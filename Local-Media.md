@@ -9,7 +9,7 @@ InterTune plays music files that are already on your phone or SD card, not just 
 
 ## The Folders tab
 
-This is the screen for your local files. Out of the box the app has four tabs, Home, Songs, Folders and Library, so Folders is already there. If you do not want it, open **Settings > Interface > Arrange tabs**, tap **Folders** so it stops being highlighted, then tap OK. The drag handle on the right of each row is for reordering, not for removing.
+This is the screen for your local files. Out of the box the app has four tabs, Home, Songs, Folders and Library, so Folders is already there. If you do not want it, open **Settings > Look and feel > Arrange tabs** and drag **Folders** below the line that reads "--- Drag below here to disable ---". The tabs above the line are shown, in that order.
 
 Three controls sit in the row at the top of the Folders screen:
 
@@ -19,7 +19,7 @@ Three controls sit in the row at the top of the Folders screen:
 
 ## Finding the scanner settings
 
-**Settings > Local media**. The same screen is also listed inside **Settings > Library and content**, and there is a **Local scanner** shortcut in the row of buttons at the top of the Home screen.
+**Settings > Local media**. There is also a **Local scanner** shortcut in the row of buttons at the top of the Home screen.
 
 ## Scan locations
 
@@ -78,7 +78,7 @@ These decide how the scanner tells one song from another, so it does not add the
 - **Two different songs are showing up as one.** For example "Bad Habits" by Ed Sheeran and "Bad Habits" by Bring Me The Horizon and Ed Sheeran. This happens when the sensitivity is set to "Match title". Put it back to "Match title and artists", or go up to "Match title, artists, albums" if the two also share an artist.
 - **You just added tags to files that had none, and now everything is duplicated.** Scan once on "Match title" so the app connects the new files to the old entries, then switch to "Match title and artists" and scan again. Doing it in that order keeps your play counts and playlists.
 - **You keep two copies of a song in different folders and only one shows up.** If the two files have different names, turn on "Strict file names". If the names are the same as well, you need "Match file paths instead of metadata".
-- **You restored a backup onto a fresh install and nothing gets scanned.** The app warns about this on **Settings > Backup and restore**: "For fresh installs of the app, custom download and local media scan paths may not work. To resolve this, remove and add them again." Remove your scan folders and add them back.
+- **You restored a backup onto a fresh install and nothing gets scanned.** Folders chosen on the old install may not carry over to a new one. Remove your scan folders in **Settings > Local media** and add them back.
 
 After changing any of these, scan again with the rescan box ticked, otherwise nothing is re-examined.
 

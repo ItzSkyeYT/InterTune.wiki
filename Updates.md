@@ -1,62 +1,51 @@
 <!-- wiki title: Updates -->
 # Updates
 
-InterTune is not on the Play Store, so it cannot update itself the way a normal app does. What it can do is check GitHub every so often and tell you when a newer version has come out. You download and install it yourself.
+InterTune is not on the Play Store, so its updates come from GitHub, or from F-Droid if that is where you installed it. The app can check for a new version, download it and hand it to Android to install. Android always asks you to confirm.
 
-It is off until you turn it on.
+Checking is off until you turn it on.
 
 ## Turning it on
 
-The last page of first time setup shows a card titled "Tell you about updates?" with two buttons, "No thanks" and "Yes, check". Whichever you pick is remembered, and you are not asked again.
+First time setup asks "Hear about new versions?". Whatever you answer is remembered.
 
-If you are updating from an older InterTune, or you restored a backup made before this existed, setup is already done but the app still has no answer on file for you. So it asks the same question once, in a pop up, next time you open it.
+You can change your mind at any time in Settings > Updates, with the switch called "Tell me about updates". On screen it says: "Checks GitHub for a newer version of InterTune each time you open the app. Off by default. Nothing is ever installed without you confirming it."
 
-You can change your mind at any point. Go to Settings > Updates and use the switch called "Tell me about updates". Turning that switch on runs a check straight away, so you find out now rather than in six hours.
+## What it checks
 
-## What it does when it is on
+It looks at InterTune's own releases at [github.com/ItzSkyeYT/InterTune](https://github.com/ItzSkyeYT/InterTune), not at [OuterTune](https://github.com/OuterTune/OuterTune), the project InterTune was forked from. Drafts and test builds marked as pre-releases are never offered.
 
-Each time you open InterTune it asks GitHub about the newest InterTune release. It will not do this more than once every six hours, so opening the app ten times in an afternoon still only means one check.
+It checks when you open the app. **Check in the background** can also look while the app is closed: "Only when the app opens" (the default), "Every hour", every 2, 5 or 10 hours, or "Once a day". You are told once when there is something new.
 
-It looks at InterTune's own releases at [github.com/ItzSkyeYT/InterTune](https://github.com/ItzSkyeYT/InterTune). It does not look at [OuterTune](https://github.com/OuterTune/OuterTune), the project InterTune was forked from. Releases marked as a draft or a pre-release are skipped, so half finished test builds are never offered to you.
-
-If the check fails, because your phone is offline or GitHub is having a bad day, the app says nothing at all. It also does not count that as a check, so it just tries again next time you open the app.
+If a check fails, because you are offline or GitHub is having a bad day, the app says nothing and tries again next time.
 
 ## Why it asks first
 
-The check is a request to GitHub's servers, and GitHub is not us. They can see your IP address and roughly what time you opened your music player. That is not a lot, but it is not nothing, and it is not something a music player needs to do in order to play music. So it is your call, and the answer is no unless you change it.
+A check is a request to GitHub's servers, and GitHub can see your IP address and roughly when you opened your music player. That is not a lot, but a music player does not need it to play music, so it is your call.
 
-## It never installs anything
+## When there is a new version
 
-There is no automatic update and no "install now" button.
+Settings > Updates shows a section called "Available" with a row reading "Version 0.12.1 is available", or whatever the new version is. The app can also show a window, "InterTune 0.12.1 is available", with **Install** and **Remind me later**.
 
-When there is a newer version, Settings > Updates gains a section called "Available" with a row reading "Version 0.10.3 is available", or whatever the new version happens to be. Tapping that row opens the release page in your browser, where you can read what changed and download the file yourself if you want it. The row says as much on screen: "Opens the release page so you can read what changed and download it yourself. InterTune never installs anything on its own."
+- **Download and install** downloads the new version and asks Android to install it. The first time, Android asks you to allow InterTune to install apps. It never installs anything without you confirming.
+- While Android installs it, a screen called "Installing InterTune 0.12.1" says what is happening. When it is done, InterTune closes by itself and the music stops. Open it again to use the new version.
+- **Open the release page instead** opens the release on GitHub, to read what changed or download the file yourself. Useful if the in-app install does not work on your phone.
+- **Skip this version** hides that version for good. A later version is still offered.
 
-This is deliberate. For one app to install another, Android makes you grant it the "install unknown apps" permission, which is a lot of trust to hand over for a small convenience.
+**Download updates automatically** fetches the new version in the background, so it is ready the moment you want it. Android still asks you to confirm the install.
 
-### If the "Available" section is not there
+### On a Samsung phone
 
-It is worked out fresh each time you open the app, and it is not saved. Two things stop it showing up:
+Samsung's Auto Blocker can stop the install. If it does not go through, the app says so and offers **Open Auto Blocker**: turn it off for a moment, install, then turn it back on if you like.
 
-- The app checked less than six hours ago, so this time it skipped the check.
-- The switch is off, so the automatic check does nothing at all.
+### Installed from F-Droid
 
-Either way, tap "Check for updates" and the section will appear if there is anything to show.
-
-## Skipping a version
-
-In that same "Available" section there is a row called "Skip this version". Tap it, the section disappears, and that particular version is never mentioned again. It is per version, so when a later one comes out you will still hear about that one.
-
-Worth knowing: after skipping, "Check for updates" will keep saying "No updates available" until something newer than the version you skipped is released. As far as the app is concerned, there is nothing left to tell you.
+Settings > Updates says "Updates come from F-Droid", and the button reads **Update in F-Droid**. F-Droid builds each release itself, so a new version can take a little while to appear there after it is on GitHub.
 
 ## Checking by hand
 
-Settings > Updates has a row called "Check for updates". Tapping it checks straight away and ignores the six hour gap. While it is working the row greys out and the words "Checking for updates" appear underneath it. If there is nothing new, a short message pops up saying "No updates available".
-
-Two things to be aware of:
-
-- It works even when the switch is off. Tapping it does contact GitHub, whatever the switch says.
-- A check that fails also shows "No updates available", because the screen cannot tell "GitHub says you are up to date" apart from "GitHub never answered". If you are not sure, check your connection and try again.
+Settings > Updates has a row called "Check for updates". It checks straight away, even with the switch off. While it works you see "Checking for updates". If there is nothing new you see "No updates available", and if GitHub could not be reached, "Could not check for updates".
 
 ## Which version am I running?
 
-Settings > Updates, at the bottom, under the heading "Application information". The row is called "Installed version" and shows the version name with a number in brackets after it, like 0.10.2 (79). The number in brackets is the build number, and that is the one the update check actually compares. Quote both if you are reporting a problem at [github.com/ItzSkyeYT/InterTune/issues](https://github.com/ItzSkyeYT/InterTune/issues).
+Settings > Updates, at the bottom, under the heading "Application information". The row called "Installed version" shows the version name with a number in brackets after it, like 0.12.1 (96). The number in brackets is the build number, the one the update check compares. Quote both when you report a problem at [github.com/ItzSkyeYT/InterTune/issues](https://github.com/ItzSkyeYT/InterTune/issues).

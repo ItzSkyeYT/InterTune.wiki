@@ -18,9 +18,9 @@ If you are on InterTune and still see this, please report it at [InterTune issue
 
 That check is satisfied by a visitor id, which is a token YouTube hands out to signed out visitors. InterTune asks for one the first time it needs it and then saves it. You do not need to be signed in for this to work.
 
-If you see the bot message, that token is usually missing. You will normally have seen "Failed to get visitorData." pop up when the app opened. Check your connection and restart the app.
+If you see the bot message, check your connection and restart the app.
 
-If it keeps happening, go to Settings > Experimental and tap the entry that starts with "Delete VisitorData". That throws the saved token away, so the app fetches a fresh one. The entry says on screen that it is not recommended for logged in users, so treat it as a last resort.
+If it keeps happening and you are signed in, set Settings > Player and audio > **Use my account to play** to **Only when a song is refused**. YouTube refuses some songs to anonymous requests, and this lets your account ask for those.
 
 ### Q: Age restricted songs, and songs only my account can play, still will not play
 

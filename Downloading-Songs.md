@@ -5,7 +5,7 @@ InterTune can save songs to your phone so they still play when you have no conne
 
 To download a song, open its menu and tap **Download**. While it is working the menu says **Downloading**, and once it is done the same entry turns into **Remove download**.
 
-The settings for all of this are in Settings > Storage, under the "Downloaded songs" heading. If you went through the setup screens the first time you opened the app, the "Song downloads" step is the same folder setting.
+The settings for all of this are in Settings > Storage and downloads, under the "Downloaded songs" heading. If you went through the setup screens the first time you opened the app, the "Song downloads" step is the same folder setting.
 
 ## The three kinds of downloads
 
@@ -23,7 +23,7 @@ The size of your internal downloads is shown straight away. Tap **Tap to calcula
 
 ## Download on Wi-Fi only
 
-Settings > Storage > **Download on Wi-Fi only** holds downloads back until you are on a connection Android treats as unmetered. A Wi-Fi network you have marked as metered does not count, and an unmetered ethernet or hotspot connection does.
+Settings > Storage and downloads > **Download on Wi-Fi only** holds downloads back until you are on a connection Android treats as unmetered. A Wi-Fi network you have marked as metered does not count, and an unmetered ethernet or hotspot connection does.
 
 If you ask for a download while this is on and you are on mobile data, the song is queued instead of failing, and InterTune tells you "Queued. Will download when Wi-Fi is available". It starts on its own once you are back on Wi-Fi. Turning the switch on or off applies straight away, including to downloads that are already queued or running, so nothing is lost by changing your mind part way through.
 
@@ -33,13 +33,13 @@ If you ask for a download while this is on and you are on mobile data, the song 
 
 ## Rescanning download folders
 
-InterTune does not notice changes you make to the external download folder or the extra import folders with a file manager straight away. If you add, remove, rename or move files there, use Settings > Storage > Advanced > **Rescan download folders…** to bring the app's database back in line.
+InterTune does not notice changes you make to the external download folder or the extra import folders with a file manager straight away. If you add, remove, rename or move files there, use Settings > Storage and downloads > Advanced > **Rescan download folders…** to bring the app's database back in line.
 
 There is also an automatic pass. With Settings > Local media > **Scan automatically** switched on (it is on by default), InterTune refreshes the download folders when you open the app, though not more often than about once every 11 hours. The manual rescan is there for when you do not want to wait.
 
 ## Moving internal downloads to the external folder
 
-First set an external download folder. Then, under Settings > Storage > Advanced, tap **Migrate downloads to external storage…**. This moves every internal download into that folder, and it cannot be undone. It can take a while on a big library, so leave the app alone until it finishes.
+First set an external download folder. Then, under Settings > Storage and downloads > Advanced, tap **Migrate downloads to external storage…**. This moves every internal download into that folder, and it cannot be undone. It can take a while on a big library, so leave the app alone until it finishes.
 
 ## Importing files from yt-dlp or anywhere else
 
@@ -50,7 +50,7 @@ For example, `my song name blah blah [uwbf82ha].opus` is registered as a downloa
 To import:
 
 1. Copy the files into your external download folder, or into a folder you have added under **Configure extra import locations…**. Subfolders are included, so you can keep them organised.
-2. Go to Settings > Storage > Advanced and tap **Rescan download folders…**.
+2. Go to Settings > Storage and downloads > Advanced and tap **Rescan download folders…**.
 
 This system links files to songs InterTune already knows about. If what you actually want is to add a whole folder of music to your library, you want the local media scanner instead. See [Local Media](https://github.com/ItzSkyeYT/InterTune/wiki/Local-Media).
 

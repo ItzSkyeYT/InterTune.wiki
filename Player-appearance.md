@@ -2,12 +2,12 @@
 # Player appearance
 
 These settings change how the now playing screen and the player controls look. They live in
-**Settings > Appearance**, in the second box under the "Theme" heading. The same settings also show
+**Settings > Look and feel**, in the second box under the "Theme" heading. The same settings also show
 up during first time setup, on the step called "Interface".
 
 ## Player background style
 
-**Settings > Appearance > Player background style**
+**Settings > Look and feel > Player background style**
 
 This sets what is drawn behind the cover art on the now playing screen.
 
@@ -15,9 +15,10 @@ This sets what is drawn behind the cover art on the now playing screen.
 - **Gradient** takes two colours out of the cover art and fades from one to the other down the
   screen, with the lighter one at the top.
 - **Blur** shows the cover art itself, blurred and stretched to fill the screen.
+- **Living blur** is the blur that moves with the music: the background breathes with the song and glows round the cover on every beat. Once it is picked, its own settings appear under it: **Living blur colours**, **Living blur strength** and **Living blur smoothing**.
 
 **Blur** only appears in the list on Android 12 or newer, because the blur it uses does not work on
-older versions. On Android 11 and older you get **Follow theme** and **Gradient** only.
+older versions. On Android 11 and older you get **Follow theme**, **Gradient** and **Living blur**.
 
 The starting choice is **Blur** on Android 12 and newer, and **Gradient** below that.
 
@@ -35,7 +36,7 @@ so the words stay readable. That happens with **Gradient** and **Blur**, not wit
 
 ## Liquid glass
 
-**Settings > Appearance > Liquid glass**
+**Settings > Look and feel > Liquid glass**
 
 Off unless you turn it on. It does two separate things.
 
@@ -69,7 +70,7 @@ Two more cases where you will see less than you expect:
 
 ## Group the player buttons
 
-**Settings > Appearance > Group the player buttons**
+**Settings > Look and feel > Group the player buttons**
 
 This one only shows up while **Liquid glass** is on, and it is on by default. On screen it says:
 "Puts shuffle, skip, play and repeat together inside one glass bar. Turn it off to have the buttons
@@ -79,7 +80,7 @@ Like the other panels, that bar needs Android 13 or newer before there is anythi
 
 ## Glass intensity
 
-**Settings > Appearance > Glass intensity**
+**Settings > Look and feel > Glass intensity**
 
 A slider from 0% to 100%, starting at 100%. It also only shows while **Liquid glass** is on, and it
 controls both halves of it at once. On screen it says: "Higher is more see-through and more strongly

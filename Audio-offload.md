@@ -7,7 +7,7 @@ Offload is off by default. Leave it off unless you have a reason to want it.
 
 ## Where the setting is
 
-Go to Settings > Experimental, find the "Debug" heading, and turn on "Enable developer settings". A block of developer options appears below it. The first two are "Enable offload" and "Gapless offload".
+Go to Settings > Advanced, find the "Debug" heading, and turn on "Enable developer settings". A block of developer options appears below it. The first two are "Enable offload" and "Gapless offload".
 
 Both are only read when the player starts up, so flipping one does nothing straight away. Close InterTune and swipe it out of your recent apps, then open it again. If that seems to make no difference, force stop InterTune from Android's app info screen, which definitely restarts the player.
 
@@ -19,7 +19,7 @@ InterTune adjusts the sound in a short chain of steps that run after a song has 
 
 - **Volume above 100%.** The volume bar in the player menu can be dragged past the mark for normal volume, up to four times the normal level. Everything past the mark is the app making the audio itself louder. With offload on, the bar still moves but the sound stops getting louder at the mark. There is nowhere else for that boost to happen, because Android's own volume control cannot go above 100%.
 - **"Skip silence"** (Settings > Player and audio > Skip silence) has no effect while offload is on.
-- **Speed and pitch**, which live behind "Advanced" in the player menu. With offload on, InterTune asks the audio chip to make the change instead of doing it itself. Some chips can, some cannot. If yours cannot, the controls move and nothing happens.
+- **The tempo and pitch sliders**, which live behind "Advanced" in the player menu. With offload on, InterTune asks the audio chip to make the change instead of doing it itself. Some chips can, some cannot. If yours cannot, the controls move and nothing happens.
 - **Equalizers and other sound effects.** Offload and sound effects do not get along. The system equalizer (the "Equalizer" button in the player menu) and add-ons like Dirac may stop applying, or the phone may quietly refuse to offload at all. If an effect you rely on goes silent, offload is the first thing to suspect.
 
 ## What still works

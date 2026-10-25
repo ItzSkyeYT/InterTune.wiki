@@ -42,7 +42,7 @@ While the bars are hidden and music is actually playing, the screen is kept awak
 
 ## The background on wide screens
 
-**Settings > Appearance > Player background style** offers **Follow theme**, **Gradient** and **Blur**. **Blur** only appears in the list on Android 12 and newer.
+**Settings > Look and feel > Player background style** offers **Follow theme**, **Gradient**, **Blur** and **Living blur**. **Blur** only appears in the list on Android 12 and newer.
 
 On a wide screen, **Blur** is quietly swapped for **Gradient**. The blur is drawn from a tiny 100 pixel copy of the cover art stretched to fill the window. On a phone the blurring hides that. On a tablet there is far more window to stretch into, and the square cover gets squashed sideways to fit as well, so it comes out blocky instead of soft. The gradient is built from the colours in the cover itself, so there is nothing to pixelate.
 
@@ -52,14 +52,14 @@ Worth knowing, and this one is not just tablets: while battery saver is on, Inte
 
 ## Force tablet UI
 
-**Settings > Experimental > Force tablet UI**, described on screen as "Enable a landscape interface that is optimized for larger screens regardless of the current screen size". It is off by default.
+**Settings > Look and feel > Force tablet UI**, described on screen as "Enable a landscape interface that is optimized for larger screens regardless of the current screen size". It is off by default.
 
 Turn it on and an ordinary phone will use the tablet layout, meaning the two pane player with the queue beside it.
 
 Two things to know first.
 
 1. **It only applies in landscape.** In portrait the switch does nothing at all, on any device. Turn the phone sideways to see any difference.
-2. **A phone is not a tablet.** Each half gets about half a phone screen, so the artwork ends up small and long titles get cut short or scroll past. That is why this lives under Experimental.
+2. **A phone is not a tablet.** Each half gets about half a phone screen, so the artwork ends up small and long titles get cut short or scroll past. That is why it is off by default.
 
 The player does not always notice the change straight away. Rotate the device once, which rebuilds the screen, and the new layout takes over.
 

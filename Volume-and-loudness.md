@@ -69,7 +69,7 @@ It exists because of the side effect described earlier. Levelling only ever turn
 Two things to watch for:
 
 - Anything above 100% is not remembered. Set it below 100% and it comes back that way next time. Set it to 250% and the next fresh start puts it back at 100%.
-- If you turned on **Enable offload**, anything above 100% does nothing. In that mode the system handles playback and the app has no way to make it louder. Levelling still works normally. That setting lives in **Settings > Experimental**, and it only shows up after you switch on **Enable developer settings** on the same screen.
+- If you turned on **Enable offload**, anything above 100% does nothing. In that mode the system handles playback and the app has no way to make it louder. Levelling still works normally. That setting lives in **Settings > Advanced**, and it only shows up after you switch on **Enable developer settings** on the same screen.
 
 ## Still sounds uneven?
 

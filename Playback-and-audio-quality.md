@@ -41,7 +41,7 @@ Tap **Fix song volumes** and the app looks the real numbers up. The line underne
 
 Offload is a different way of playing sound, where a dedicated chip in your phone does the work instead of the main processor. It can save battery. It also breaks playback on a lot of phones.
 
-It is off, and it is hidden. Go to Settings > Experimental, scroll down to the Debug section, and turn on **Enable developer settings**. **Enable offload** then appears below it, along with **Gapless offload**, which stays greyed out until Enable offload is on. Turning either of them on or off only takes effect after you close the app and open it again.
+It is off, and it is hidden. Go to Settings > Advanced, scroll down to the Debug section, and turn on **Enable developer settings**. **Enable offload** then appears below it, along with **Gapless offload**, which stays greyed out until Enable offload is on. Turning either of them on or off only takes effect after you close the app and open it again.
 
 Skip silence stops working while offload is actually in use, because the part of the player that removes the quiet bits gets bypassed. Audio normalization is not affected and keeps working either way.
 
@@ -49,8 +49,8 @@ Read [Audio offload](https://github.com/ItzSkyeYT/InterTune/wiki/Audio-offload) 
 
 ## Saving data
 
-Two more settings worth knowing about, both in Settings > Storage.
+Two more settings worth knowing about, both in Settings > Storage and downloads.
 
 **Download on Wi-Fi only**, under Downloaded songs, is off by default. Turn it on and downloads wait for Wi-Fi. Ask for one while on mobile data and a message tells you it has been queued, then it starts by itself once you are back on Wi-Fi. Turning the setting on halfway through a download is safe, anything in progress just pauses and carries on later.
 
-**Max cache size**, under Song Cache, is set to Off. Change it to a size and the songs you stream are kept on the phone, so playing the same song again does not spend your data a second time. Once that space is full, the songs you have not played for the longest are dropped first. There is an Unlimited option if you would rather not set a limit. Changing this needs an app restart.
+**Maximum song cache size**, under Song Cache, is set to Off. Change it to a size and the songs you stream are kept on the phone, so playing the same song again does not spend your data a second time. Once that space is full, the songs you have not played for the longest are dropped first. There is an Unlimited option if you would rather not set a limit. Changing this needs an app restart.
