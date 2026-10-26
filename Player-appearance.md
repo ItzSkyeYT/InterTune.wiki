@@ -72,7 +72,7 @@ Two more cases where you will see less than you expect:
 
 **Settings > Look and feel > Group the player buttons**
 
-This one only shows up while **Liquid glass** is on, and it is on by default. On screen it says:
+It stays greyed out until **Liquid glass** is on, and it is on by default. On screen it says:
 "Puts shuffle, skip, play and repeat together inside one glass bar. Turn it off to have the buttons
 sit on their own over the artwork. Needs Liquid glass to be on."
 

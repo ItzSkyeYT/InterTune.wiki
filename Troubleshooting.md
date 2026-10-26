@@ -71,7 +71,7 @@ More on scanning is in [Local media](https://github.com/ItzSkyeYT/InterTune/wiki
 ## The app looks wrong after an update
 
 - **Close it fully and open it again.** Some settings only apply on a fresh start, and the app tells you so with "An app restart is required for changes to take effect".
-- **Check the appearance settings.** They all live in `Settings > Look and feel`: **Player background style**, **Liquid glass**, and, once Liquid glass is on, **Group the player buttons** and **Glass intensity**. Those last two stay hidden until Liquid glass is on, which catches people out.
+- **Check the appearance settings.** They all live in `Settings > Look and feel`: **Player background style**, **Liquid glass**, **Group the player buttons** (greyed out until Liquid glass is on) and **Glass intensity** (hidden until Liquid glass is on, which catches people out).
 - **Blurry, wrong sized or missing album art**: `Settings > Storage and downloads > Image Cache > Clear image cache`. It will be downloaded again.
 - **Using Android's high contrast mode?** Turn off **Enable dynamic theme** in `Settings > Look and feel`, which reveals **High contrast mode compatibility**, then turn that on.
 - **Your library looks empty.** InterTune has its own app id, so Android treats it as a different app from OuterTune and installs it next to it rather than updating it. If you have just moved across, that is a fresh install, not lost data. Take a **Backup** in the old app under `Settings > Backup and restore`, then **Restore** it in the new one. The app closes and reopens itself when the restore finishes.
