@@ -5,22 +5,32 @@ Audio offload hands the job of decoding and playing your music to a small dedica
 
 Offload is off by default. Leave it off unless you have a reason to want it.
 
+There is one other way it comes on: [Battery use](Battery-use) on **Saver** uses offload by itself, without the switch below, whenever nothing needs InterTune's own sound processing. Saver also comes on with the phone's battery saver, unless you turn that off under Battery use.
+
 ## Where the setting is
 
 Go to Settings > Advanced, find the "Debug" heading, and turn on "Enable developer settings". A block of developer options appears below it. The first two are "Enable offload" and "Gapless offload".
 
-Both are only read when the player starts up, so flipping one does nothing straight away. Close InterTune and swipe it out of your recent apps, then open it again. If that seems to make no difference, force stop InterTune from Android's app info screen, which definitely restarts the player.
+"Enable offload" reaches the player as soon as you flip it. "Gapless offload" is only read when the player starts up, so flipping it does nothing straight away. Close InterTune and swipe it out of your recent apps, then open it again. If that seems to make no difference, force stop InterTune from Android's app info screen, which definitely restarts the player.
 
 Offload needs Android 10 or newer to work at all. Opus, which is the format InterTune prefers when streaming from YouTube Music, needs Android 11 or newer.
 
+## What makes InterTune skip offload
+
+InterTune adjusts the sound in a short chain of steps that run after a song has been decoded. Offload takes the decoding out of the app, so that chain is never built and none of it runs. So while any of these is in use, InterTune plays the song the normal way, even with offload switched on:
+
+- "Skip silence" (Settings > Player and audio > Skip silence)
+- a speed or pitch other than normal, from the sliders behind "Advanced" in the player menu
+- the "Equalizer" in Settings > Player and audio
+- "Spatial audio" and "Fade between tracks"
+- a sleep timer that is counting down
+
+They all keep working, and offload takes over again once they are off.
+
 ## What you lose by turning it on
 
-InterTune adjusts the sound in a short chain of steps that run after a song has been decoded. Offload takes the decoding out of the app, so that chain is never built and none of it runs. In practice:
-
-- **Volume above 100%.** The volume bar in the player menu can be dragged past the mark for normal volume, up to four times the normal level. Everything past the mark is the app making the audio itself louder. With offload on, the bar still moves but the sound stops getting louder at the mark. There is nowhere else for that boost to happen, because Android's own volume control cannot go above 100%.
-- **"Skip silence"** (Settings > Player and audio > Skip silence) has no effect while offload is on.
-- **The tempo and pitch sliders**, which live behind "Advanced" in the player menu. With offload on, InterTune asks the audio chip to make the change instead of doing it itself. Some chips can, some cannot. If yours cannot, the controls move and nothing happens.
-- **Equalizers and other sound effects.** Offload and sound effects do not get along. The system equalizer (the "Equalizer" button in the player menu) and add-ons like Dirac may stop applying, or the phone may quietly refuse to offload at all. If an effect you rely on goes silent, offload is the first thing to suspect.
+- **Volume above 100%.** The volume bar in the player menu can be dragged past the mark for normal volume, up to four times the normal level. Everything past the mark is the app making the audio itself louder. With offload on, the bar still moves but the sound stops getting louder at the mark. There is nowhere else for that boost to happen, because Android's own volume control cannot go above 100%. On Battery use's Saver, the bar stops at the mark.
+- **Your phone's own equalizer and other sound effects.** Offload and sound effects do not get along. The system equalizer (the "Equalizer" button in the player menu) and add-ons like Dirac may stop applying, or the phone may quietly refuse to offload at all. If an effect you rely on goes silent, offload is the first thing to suspect.
 
 ## What still works
 
@@ -45,7 +55,7 @@ The common ones, none of which happen on every phone:
 - Resuming a song plays it from the start instead of from where you left off.
 - On some MediaTek chips, sound stops after roughly 5 to 15 seconds.
 
-These are limits of the phone, not things InterTune can patch around. If offload misbehaves, turn it back off.
+These are limits of the phone, not things InterTune can patch around. If offload misbehaves, turn it back off. If it only happens while Battery use is on Saver, pick "Balanced" there instead, and if Saver came on with the phone's battery saver, turn off "Follow the phone's battery saver".
 
 ## Reporting a problem
 

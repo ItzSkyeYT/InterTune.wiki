@@ -6,16 +6,20 @@
 - [Music library](Music-library)
 - [Local media](Local-Media)
 - [Downloading songs](Downloading-Songs)
+- [Song recognition](Song-recognition)
 
 **Sound**
 
 - [Playback and audio quality](Playback-and-audio-quality)
 - [Volume and loudness](Volume-and-loudness)
 - [Audio offload](Audio-offload)
+- [Battery use](Battery-use)
 
 **Look and layout**
 
 - [Player appearance](Player-appearance)
+- [Lyrics](Lyrics)
+- [Home screen widget](Home-screen-widget)
 - [Tablets and large screens](Tablets-and-large-screens)
 
 **Help**

@@ -13,6 +13,8 @@ YouTube measures how loud each song is and publishes that figure. InterTune save
 
 You can see the figure for a YouTube song that is playing. Open the player, tap the three dots button, tap **Details**, and look at the **Loudness** line. If it says "Unknown", that song has nothing stored, which is exactly what the repair button further down this page is for. Files stored on your own phone have no **Loudness** line at all.
 
+**Signal path**, in the same menu, shows what levelling actually did to the song playing: how many dB it was turned down to match your other songs, or that it was not needed. See [Playback and audio quality](Playback-and-audio-quality).
+
 ## Audio normalization
 
 **Settings > Player and audio > Audio normalization**. It is on by default.
@@ -66,10 +68,11 @@ The slider goes up to four times normal volume, which is +12 dB. There is a smal
 
 It exists because of the side effect described earlier. Levelling only ever turns things down, so with it on, playback sits below full volume. The boost is how you get that back for a quiet track, a quiet pair of headphones, or a noisy bus. Peaks are rounded off rather than left to distort harshly, but the app is still making a finished recording louder than it was made to be, so a big boost will not sound as good as the original. Use it when you need it, not as a default.
 
-Two things to watch for:
+Three things to watch for:
 
 - Anything above 100% is not remembered. Set it below 100% and it comes back that way next time. Set it to 250% and the next fresh start puts it back at 100%.
 - If you turned on **Enable offload**, anything above 100% does nothing. In that mode the system handles playback and the app has no way to make it louder. Levelling still works normally. That setting lives in **Settings > Advanced**, and it only shows up after you switch on **Enable developer settings** on the same screen.
+- While [Battery use](Battery-use) is on **Saver**, the slider stops at 100%, for the same reason: Saver hands songs to the phone's low-power audio path. Leave Saver and it goes past 100% again.
 
 ## Still sounds uneven?
 

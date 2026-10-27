@@ -5,13 +5,16 @@ Everything here is in Settings > Player and audio, unless it says otherwise.
 
 ## Audio quality
 
-Settings > Player and audio > Audio quality. There are three choices.
+Settings > Player and audio > Audio quality. There are four choices.
 
+- **Highest available**. Always the biggest version YouTube offers for that song, on any connection.
 - **Auto**. This is what you get if you never touch the setting. On Wi-Fi it takes the best version of the song. On mobile data it takes the smallest one, to save your data. (To be exact, it goes by whether your phone counts the connection as one that costs data, so a Wi-Fi network you have marked as metered counts as mobile data here.)
 - **High**. Always the best version, including on mobile data.
 - **Low**. Always the smallest version, including on Wi-Fi.
 
-InterTune does not pick a bitrate of its own. It asks YouTube which versions of that song exist and takes the biggest or the smallest from that list, so what you actually get depends on the song. When two versions are close in size it leans towards the Opus one, a format that sounds better for the space it takes.
+InterTune does not pick a bitrate of its own. It asks YouTube which versions of that song exist and takes the biggest or the smallest from that list, so what you actually get depends on the song. When two versions are close in size, Auto, High and Low lean towards the Opus one, a format that sounds better for the space it takes. Highest available skips that and always takes the biggest.
+
+While [Battery use](Battery-use) is on **Saver**, songs stream at Low on mobile data, whatever this is set to. If you picked High or Highest available, a line under the row says so.
 
 This only affects songs streamed from YouTube. Files already on your phone play exactly as they are.
 
@@ -37,13 +40,27 @@ Normalization needs to know how loud a song is, and for some songs that number n
 
 Tap **Fix song volumes** and the app looks the real numbers up. The line underneath tells you how many songs still need it, and the setting is greyed out when there is nothing to do. It needs an internet connection. It only looks at songs you have played or downloaded before, and it leaves files on your phone alone. Tap it again while it is running to stop it. If YouTube starts refusing the requests it stops on its own and tells you to try again later. The song playing right now is skipped on purpose and gets picked up the next time you run it.
 
+## Signal path
+
+This one is in the player, not in Settings: tap the three dots button on the now playing screen, then **Signal path**. It shows what happens to the song playing right now, from where it comes from to where you hear it, one row per step:
+
+- where it comes from, YouTube or this phone, with its format and bitrate
+- **Audio normalization**: off, not needed for this song, or how many dB it was turned down to match your other songs
+- **Equalizer**, **Spatial audio** and **Speed and pitch**: off or normal, or what they are doing
+- **Skip silence**, when it is on
+- where it plays, such as the phone speaker or your headphones by name, and the phone's media volume
+
+A green dot means untouched, an amber dot means a setting you chose is changing the sound, and a grey dot says where it plays. If a song sounds wrong, the amber rows are the settings to look at first.
+
 ## Audio offload
 
 Offload is a different way of playing sound, where a dedicated chip in your phone does the work instead of the main processor. It can save battery. It also breaks playback on a lot of phones.
 
-It is off, and it is hidden. Go to Settings > Advanced, scroll down to the Debug section, and turn on **Enable developer settings**. **Enable offload** then appears below it, along with **Gapless offload**, which stays greyed out until Enable offload is on. Turning either of them on or off only takes effect after you close the app and open it again.
+Its switch is off, and it is hidden. Go to Settings > Advanced, scroll down to the Debug section, and turn on **Enable developer settings**. **Enable offload** then appears below it, along with **Gapless offload**, which stays greyed out until Enable offload is on. Gapless offload only takes effect after you close the app and open it again.
 
-Skip silence stops working while offload is actually in use, because the part of the player that removes the quiet bits gets bypassed. Audio normalization is not affected and keeps working either way.
+[Battery use](Battery-use) on **Saver** uses offload as well, without that switch.
+
+Offload skips InterTune's own sound processing, so the app leaves it aside while something needs that processing: **Skip silence**, a speed or pitch other than normal, the **Equalizer**, **Spatial audio**, **Fade between tracks**, or a sleep timer that is counting down. Those keep working, and offload takes over again once they are off. Audio normalization is not affected and keeps working either way.
 
 Read [Audio offload](https://github.com/ItzSkyeYT/InterTune/wiki/Audio-offload) before you switch it on. That page lists what goes wrong and on which phones.
 
@@ -51,6 +68,6 @@ Read [Audio offload](https://github.com/ItzSkyeYT/InterTune/wiki/Audio-offload) 
 
 Two more settings worth knowing about, both in Settings > Storage and downloads.
 
-**Download on Wi-Fi only**, under Downloaded songs, is off by default. Turn it on and downloads wait for Wi-Fi. Ask for one while on mobile data and a message tells you it has been queued, then it starts by itself once you are back on Wi-Fi. Turning the setting on halfway through a download is safe, anything in progress just pauses and carries on later.
+**Download on Wi-Fi only**, under Downloaded songs, is off by default. Turn it on and downloads wait for Wi-Fi. Ask for one while on mobile data and a message tells you it has been queued, then it starts by itself once you are back on Wi-Fi. Turning the setting on halfway through a download is safe, anything in progress just pauses and carries on later. [Battery use](Battery-use) on **Saver** holds downloads for Wi-Fi in the same way.
 
-**Maximum song cache size**, under Song Cache, is set to Off. Change it to a size and the songs you stream are kept on the phone, so playing the same song again does not spend your data a second time. Once that space is full, the songs you have not played for the longest are dropped first. There is an Unlimited option if you would rather not set a limit. Changing this needs an app restart.
+**Maximum song cache size**, under Song Cache, keeps the songs you stream on the phone, so playing the same song again does not spend your data a second time. A new install starts at 256 MB. An install updated from an older version keeps what it had, which is Off unless you picked a size. Once that space is full, the songs you have not played for the longest are dropped first. There is an Unlimited option if you would rather not set a limit. Changing this needs an app restart.

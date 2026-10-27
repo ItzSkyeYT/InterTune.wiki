@@ -3,14 +3,14 @@
 
 InterTune can save songs to your phone so they still play when you have no connection. This page covers where those files end up, how to use a folder you can open yourself, and how to bring in files you got somewhere else.
 
-To download a song, open its menu and tap **Download**. While it is working the menu says **Downloading**, and once it is done the same entry turns into **Remove download**.
+To download a song, open its menu and tap **Download**. While it is working the menu says **Downloading**, and once it is done the same entry turns into **Remove download**. A notification counts the songs as they download. Tap it to open Downloaded songs.
 
-The settings for all of this are in Settings > Storage and downloads, under the "Downloaded songs" heading. If you went through the setup screens the first time you opened the app, the "Song downloads" step is the same folder setting.
+The settings for all of this are in Settings > Storage and downloads, under the "Downloaded songs" heading.
 
 ## The three kinds of downloads
 
-1. **Internal downloads.** Every song you download inside InterTune is saved here. It is the app's own private storage, so a file manager cannot see it (only a rooted phone can). These are the downloads you get if you never touch any of the folder settings.
-2. **External downloads.** A folder on your normal storage (internal storage or an SD card) that you pick under **Set external download folder…**. You can open it with any file manager. Downloading a song does not put it here on its own. This folder holds downloads you have moved out of internal storage, plus any files you copy in yourself. InterTune writes into this folder and deletes files from it, so give it an empty folder used for nothing else.
+1. **Internal downloads.** The app's own private storage, so a file manager cannot see it (only a rooted phone can). Every download is made here first. If you never set an external download folder, this is where your downloads stay.
+2. **External downloads.** A folder on your normal storage (internal storage or an SD card) that you pick under **Set external download folder…**. You can open it with any file manager. Once the folder is set, each new download moves into it when the downloads under way have finished. Songs you downloaded before you set the folder stay in internal storage until you move them, as described below. The folder also holds any files you copy in yourself. InterTune writes into this folder and deletes files from it, so give it an empty folder used for nothing else.
 3. **Extra import folders.** Folders InterTune only reads songs from, set under **Configure extra import locations…** in the Advanced section. It never adds or changes files there, with one exception: if you tap **Remove download** on a song that lives in one of these folders, the file itself is deleted.
 
 InterTune will not accept a download folder that clashes with your local media scan folders. If you get "Invalid selection", pick a different one.
@@ -27,9 +27,11 @@ Settings > Storage and downloads > **Download on Wi-Fi only** holds downloads ba
 
 If you ask for a download while this is on and you are on mobile data, the song is queued instead of failing, and InterTune tells you "Queued. Will download when Wi-Fi is available". It starts on its own once you are back on Wi-Fi. Turning the switch on or off applies straight away, including to downloads that are already queued or running, so nothing is lost by changing your mind part way through.
 
+While [Battery use](Battery-use) is on **Saver**, downloads wait for Wi-Fi even with this switch off. The switch then shows as on and greyed out, with a line under it saying Battery use set it. Leave Saver and it is back to how you set it.
+
 ## Clearing downloads
 
-**Clear all downloads** only removes internal downloads. Files in the external download folder and in extra import folders are left alone, and you remove those yourself, either with **Remove download** in the song's menu or with a file manager. This is on purpose, so one tap cannot wipe a folder of files you collected by hand.
+**Clear all downloads** only removes internal downloads. Files in the external download folder and in extra import folders are left alone, and you remove those yourself, either with **Remove download** in the song's menu or with a file manager. This is on purpose, so one tap cannot wipe a folder of files you collected by hand. With an external download folder set, your newer downloads are in it, so they stay too.
 
 ## Rescanning download folders
 
@@ -39,7 +41,7 @@ There is also an automatic pass. With Settings > Local media > **Scan automatica
 
 ## Moving internal downloads to the external folder
 
-First set an external download folder. Then, under Settings > Storage and downloads > Advanced, tap **Migrate downloads to external storage…**. This moves every internal download into that folder, and it cannot be undone. It can take a while on a big library, so leave the app alone until it finishes.
+New downloads move into the external folder by themselves once it is set, so this is for the songs you downloaded before that. First set an external download folder. Then, under Settings > Storage and downloads > Advanced, tap **Migrate downloads to external storage…**. This moves every internal download into that folder, and it cannot be undone. It can take a while on a big library, so leave the app alone until it finishes.
 
 ## Importing files from yt-dlp or anywhere else
 

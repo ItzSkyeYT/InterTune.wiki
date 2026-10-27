@@ -8,7 +8,7 @@ This is the bug InterTune exists to fix, so on InterTune it should not happen.
 
 What is going on: YouTube serves audio to different kinds of "client". A client is just what sort of app YouTube thinks is asking, like a phone, a TV or a games console. In August 2026 YouTube started demanding an extra security token from the two clients OuterTune asks as. A client that owes that token and does not send one gets about 1 MB of audio, and then the server refuses everything after it. The limit is on how much data, not how much time, so the better your audio quality the sooner the song cuts out. It works out at somewhere between half a minute and a minute of music.
 
-InterTune adds another client, an Apple Vision Pro headset. YouTube does not demand the token from that one, so it hands over the whole track. InterTune tries it before falling back to the iPhone client that gets cut off. Downloads go through the same code, so they are fixed too.
+InterTune adds another client, an Apple Vision Pro headset. YouTube does not demand the token from that one, so it hands over the whole track. InterTune tries it before falling back to the iPhone client that gets cut off. Downloads go through the same code, so they are fixed too. If YouTube refuses every one of those for a song, InterTune can still play it over SABR, the way YouTube's own apps stream.
 
 Upstream OuterTune still has this. They stopped supporting YouTube Music in February 2026 and marked the error Won't Fix. Their tracking issue is [OuterTune#735](https://github.com/OuterTune/OuterTune/issues/735), which is on upstream's own tracker, not this fork's.
 
@@ -24,11 +24,13 @@ If it keeps happening and you are signed in, set Settings > Player and audio > *
 
 ### Q: Age restricted songs, and songs only my account can play, still will not play
 
-That part is not fixed, and it is a deliberate trade off.
+Sign in, and check Settings > Player and audio > **Use my account to play**. YouTube refuses some songs to anyone who is not signed in, age restricted ones among them.
 
-The clients that will hand over a full track are ones InterTune can only use signed out. So every request for the actual audio goes out anonymously, even while you are signed in to the app. YouTube sees a signed out stranger asking, and anything it will only give to a signed in account is likely to fail.
+- **Only when a song is refused**, the default, asks for a song with your account once the anonymous ways have failed. A song every other way calls unavailable is asked of your account too, before InterTune gives up on it.
+- **Always** asks with your account first, for every song.
+- **Never** keeps every request anonymous, so those songs fail.
 
-Signing in is still worth doing. Only playback is affected. Your library, playlists, likes and recommendations all use your account as normal.
+Your account still has to be one YouTube lets play the song, so an age restricted song needs an account YouTube treats as an adult's. Signed out, InterTune does not try to get past an age check at all.
 
 ### Q: Why can't I modify my synced playlist when I am logged in?
 
@@ -43,7 +45,9 @@ For more about the different kinds of playlist, see [Music library](https://gith
 
 ### Q: How do I scrobble music to LastFM, LibreFM, ListenBrainz or GNU FM?
 
-InterTune does not do this itself. Use a separate scrobbler app that watches whatever is playing on your phone. [Pano Scrobbler](https://play.google.com/store/apps/details?id=com.arn.scrobble) is one option.
+Last.fm is built in. In Settings > Account and sync, tap **Connect a Last.fm account** and approve InterTune on Last.fm's own page, so your password never goes through the app. **Scrobble what I play**, on once you are connected, sends finished songs to your Last.fm history. Last.fm counts a song once half of it, or four minutes, has played. A copy of InterTune built by someone else may say "Not available in this build" there instead.
+
+For LibreFM, ListenBrainz or GNU FM, use a separate scrobbler app that watches whatever is playing on your phone. [Pano Scrobbler](https://play.google.com/store/apps/details?id=com.arn.scrobble) is one option.
 
 ### Q: Why is InterTune not showing in Android Auto?
 
@@ -58,3 +62,16 @@ Android Auto hides apps that did not come from the Play Store until you turn on 
 No. InterTune is a separate app with its own name and its own signing key, so Android treats it as unrelated to OuterTune. It installs next to OuterTune rather than replacing it, and it cannot update an existing OuterTune install.
 
 To bring your data across, make a backup in OuterTune at Settings > Backup and restore, then restore that file in InterTune at the same place. InterTune is built on OuterTune 0.10.1, so a backup made by a much newer OuterTune may be turned away with "Could not restore incompatible database".
+
+### Q: Which link does Share send?
+
+The first time you share a song or an album, InterTune asks "Which link?":
+
+- **YouTube Music link**, which opens in YouTube Music or in InterTune.
+- **A page for any music app**, a page on intertune.app where whoever opens it picks their own app: Spotify, Apple Music, Deezer and others.
+
+Your pick is kept for later shares. Change it any time at Settings > Library and content > **Links you share**. If you back out of the question, nothing is shared and the next share asks again.
+
+Someone who has InterTune and taps a page link in a chat goes straight to the song in the app, on its album. Everyone else gets the page.
+
+Making the page link sends nothing anywhere. The song's name and artists travel inside the link, and the page looks the song up from the phone or computer of whoever opens it.
