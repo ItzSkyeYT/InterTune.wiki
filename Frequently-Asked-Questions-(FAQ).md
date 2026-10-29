@@ -2,6 +2,12 @@
 
 # FAQ
 
+### Q: Is InterTune safe?
+
+InterTune is open source, so anyone can read every line of it on GitHub. F-Droid builds it from that code itself and checks it's the same app as ours, and there are no ads and no tracking.
+
+Get it from [GitHub](https://github.com/ItzSkyeYT/InterTune/releases), [F-Droid](https://f-droid.org/packages/dev.skye.intertune/), Obtainium or the Orion Store: other copies, including apps with the same name on the Play Store, aren't ours.
+
 ### Q: Songs stop partway through with "Source error (2004): Response code: 403"
 
 This is the bug InterTune exists to fix, so on InterTune it should not happen.
