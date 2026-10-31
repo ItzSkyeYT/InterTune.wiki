@@ -81,3 +81,30 @@ Your pick is kept for later shares. Change it any time at Settings > Library and
 Someone who has InterTune and taps a page link in a chat goes straight to the song in the app, on its album. Everyone else gets the page.
 
 Making the page link sends nothing anywhere. The song's name and artists travel inside the link, and the page looks the song up from the phone or computer of whoever opens it.
+
+### Q: Where does the name InterTune come from?
+
+It is the intersection of the two apps it comes from: InnerTune ∩ OuterTune. InnerTune, by Zion Huang, came first. OuterTune, by Michael Zh and Davide Garberi, was built on it, and InterTune is built on OuterTune.
+
+### Q: Who makes InterTune?
+
+Mel Boro (ItzSkyeYT on GitHub), as a one person project, with help from the people who translate it and report what breaks.
+
+### Q: Is there an iPhone or computer version?
+
+No. InterTune is an Android app, for Android 7.0 or later. There is no iPhone, iPad or computer version.
+
+### Q: Is InterTune free?
+
+Yes: free, with no ads and nothing to buy. If you want to give something back, send a direct message to the owner of [InterTune's Discord](https://discord.gg/68jmqhMjXk). Donors who agree are thanked in the [README](https://github.com/ItzSkyeYT/InterTune#donors).
+
+### Q: How can I help?
+
+- Translate it into your language on [Weblate](https://hosted.weblate.org/engage/intertune/).
+- Report what breaks on [GitHub](https://github.com/ItzSkyeYT/InterTune/issues), or on [Discord](https://discord.gg/68jmqhMjXk).
+- Share ideas in #feature-requests on Discord, after a look at the [Roadmap](https://github.com/ItzSkyeYT/InterTune#roadmap).
+- Star [InterTune on GitHub](https://github.com/ItzSkyeYT/InterTune): it helps people find the real one.
+
+### Q: Do I need to sign in?
+
+No, everything works without an account. Signing in is optional, and there is a small chance that YouTube restricts or closes an account used with InterTune.
