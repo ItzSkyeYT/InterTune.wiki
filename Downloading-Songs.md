@@ -5,6 +5,8 @@ InterTune can save songs to your phone so they still play when you have no conne
 
 To download a song, open its menu and tap **Download**. While it is working the menu says **Downloading**, and once it is done the same entry turns into **Remove download**. A notification counts the songs as they download. Tap it to open Downloaded songs.
 
+Each download keeps its cover in the app's own storage, so the cover shows in your lists and in the player with no connection. Songs downloaded before 0.12.6 get theirs the next time the app is online.
+
 The settings for all of this are in Settings > Storage and downloads, under the "Downloaded songs" heading.
 
 ## The three kinds of downloads

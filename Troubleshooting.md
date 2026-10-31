@@ -80,6 +80,10 @@ More on scanning is in [Local media](https://github.com/ItzSkyeYT/InterTune/wiki
 - **Using Android's high contrast mode?** Turn off **Enable dynamic theme** in `Settings > Look and feel`, which reveals **High contrast mode compatibility**, then turn that on.
 - **Your library looks empty.** InterTune has its own app id, so Android treats it as a different app from OuterTune and installs it next to it rather than updating it. If you have just moved across, that is a fresh install, not lost data. Take a **Backup** in the old app under `Settings > Backup and restore`, then **Restore** it in the new one. The app closes and reopens itself when the restore finishes.
 
+## Links open in the other InterTune app
+
+With two InterTune apps on the phone, like InterTune and InterTune Preview, YouTube Music and intertune.app links open in one of them. In the app that should not take them, turn off `Settings > Library and content > Open links in InterTune`. **Android's link settings**, under that switch, show which app Android picks.
+
 ## Reporting a bug
 
 Report it at **https://github.com/ItzSkyeYT/InterTune/issues**, or from inside the app at `Settings > About > Submit a bug report (Via GitHub)`. That first opens **Report a problem**: the last thing that went wrong, as the app noted it, with what led up to it and what the connection, battery and playback were like. **Copy** puts it on your clipboard, and **Open the form** opens the bug form on GitHub with the version and your phone filled in. Nothing leaves the phone unless you send it. For questions rather than bugs, `Settings > About > Help and support (Via GitHub)` opens the discussions page instead.

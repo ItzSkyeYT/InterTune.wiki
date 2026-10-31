@@ -36,7 +36,7 @@ Settings > Updates shows a section called "Available" with a row reading "Versio
 
 ### On a Samsung phone
 
-Samsung's Auto Blocker can stop the install. If it does not go through, the app says so and offers **Open Auto Blocker**: turn it off for a moment, install, then turn it back on if you like.
+Samsung's Auto Blocker can stop the install. If it does not go through, the app says so and offers **Open Auto Blocker**: turn it off, come back to InterTune, and the install starts again by itself. Once the new version is in, it reminds you to turn Auto Blocker back on. This works for updates from 0.12.6 on.
 
 ### Installed from F-Droid
 
