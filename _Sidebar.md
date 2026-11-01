@@ -27,3 +27,4 @@
 - [Troubleshooting](Troubleshooting)
 - [FAQ](Frequently-Asked-Questions-(FAQ))
 - [Updates](Updates)
+- [Why not on the Play Store](Why-InterTune-is-not-on-the-Play-Store)

@@ -6,7 +6,7 @@
 
 InterTune is open source, so anyone can read every line of it on GitHub. F-Droid builds it from that code itself and checks it's the same app as ours, and there are no ads and no tracking.
 
-Get it from [GitHub](https://github.com/ItzSkyeYT/InterTune/releases), [F-Droid](https://f-droid.org/packages/dev.skye.intertune/), Obtainium, the Orion Store or OpenAPK: other copies, including apps with the same name on the Play Store, aren't ours.
+Get it from [GitHub](https://github.com/ItzSkyeYT/InterTune/releases), [F-Droid](https://f-droid.org/packages/dev.skye.intertune/), Obtainium, the Orion Store or OpenAPK: other copies, including apps with the same name on the Play Store, aren't ours. [Why InterTune is not on the Play Store](Why-InterTune-is-not-on-the-Play-Store).
 
 ### Q: Songs stop partway through with "Source error (2004): Response code: 403"
 
