@@ -17,7 +17,7 @@ The first setting, **Style**, picks how the widget is drawn.
 
 - **Cover**, the style a new widget starts with: the cover beside or above the song, on a background taken from the cover's colours.
 - **Full cover**: the cover fills the whole widget, with the song's name over it and the buttons on one pane of glass.
-- **Shelf**: what is playing along the top, and under it a list of covers to tap. It can also show the list alone.
+- **Shelf**: what is playing along the top, and under it a list of covers to tap. It can also show the list alone. Since 0.12.7 it comes in three looks, picked under **Look**: **Big cover**, **Crate** and **Records**.
 
 Each style is laid out for every size, so the widget changes shape when you resize it rather than just shrinking. At one cell it is the cover with a play button. On a tablet or the inside screen of a foldable, a wide **Cover** or **Full cover** shows Up next beside what is playing. **Shelf** fits more rows of covers as it grows taller.
 

@@ -76,6 +76,8 @@ The first time you share a song or an album, InterTune asks "Which link?":
 - **YouTube Music link**, which opens in YouTube Music or in InterTune.
 - **A page for any music app**, a page on intertune.app where whoever opens it picks their own app: Spotify, Apple Music, Deezer and others.
 
+Since 0.12.7, a song shared as InterTune's page shows its name and cover in chat apps.
+
 Your pick is kept for later shares. Change it any time at Settings > Library and content > **Links you share**. If you back out of the question, nothing is shared and the next share asks again.
 
 Someone who has InterTune and taps a page link in a chat goes straight to the song in the app, on its album. Everyone else gets the page.

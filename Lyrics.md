@@ -29,3 +29,7 @@ On, the lyrics keep the line being sung in view, and glide back to it when you l
 ---
 
 Lyrics timing and Follow the song are InterTune's own. Upstream [OuterTune](https://github.com/OuterTune/OuterTune) does not have them, so report problems with them at [InterTune's issues](https://github.com/ItzSkyeYT/InterTune/issues), and say which song it was.
+
+## Share lyrics
+
+Long-press a line in the lyrics, pick the lines you want, and share them as a picture or a video. A picture takes up to 5 lines. A video takes up to ten minutes of the song (one minute before 0.12.7), with the song playing under the words, and the screen stays on while it is made. With Living blur on, the video's background moves with the music, as it does in the player.
