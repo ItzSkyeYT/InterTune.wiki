@@ -23,6 +23,15 @@ If that has not done it:
 
 If only *some* songs are much quieter than the rest, the app does not know how loud those songs really are, so it plays them cautiously low. `Settings > Player and audio > Fix song volumes` tells you how many songs are in that state and looks up the missing values for you. It needs an internet connection, and it is greyed out when there is nothing left to do. Local files are never adjusted, because there is nothing to look up.
 
+## Search, a radio or Home will not load
+
+Since 0.12.8 the app says why, on the screen, with the button that fixes it:
+
+- **Your YouTube sign-in expired**: YouTube no longer accepts the sign-in InterTune keeps. **Sign in again** brings search, radios and mixes back.
+- **YouTube can't be reached**: this connection is not getting through to YouTube. Tap **Retry**, or look at **Proxy settings**. With a VPN, make sure its split tunnelling includes InterTune, or try another network.
+
+The Account page says the same when it is empty.
+
 ## A song will not play
 
 You will usually see one of these:
@@ -86,7 +95,13 @@ With two InterTune apps on the phone, like InterTune and InterTune Preview, YouT
 
 ## Reporting a bug
 
-Report it at **https://github.com/ItzSkyeYT/InterTune/issues**, or from inside the app at `Settings > About > Submit a bug report (Via GitHub)`. That first opens **Report a problem**: the last thing that went wrong, as the app noted it, with what led up to it and what the connection, battery and playback were like. **Copy** puts it on your clipboard, and **Open the form** opens the bug form on GitHub with the version and your phone filled in. Nothing leaves the phone unless you send it. For questions rather than bugs, `Settings > About > Help and support (Via GitHub)` opens the discussions page instead.
+From inside the app, `Settings > About > Submit a bug report (Via GitHub)` opens **Report a problem**: the last thing that went wrong, as the app noted it, with what led up to it and what the connection, battery and playback were like. Since 0.12.8 you do not need GitHub to send it:
+
+- **Send to InterTune** sends the report for you. With **Anonymous**, no account is needed: add what happened and, if you like, how to reach you (only the InterTune team sees that), and you get a link to follow it on GitHub. Some reports go on GitHub only once someone has looked at them. With **GitHub account** it opens the bug form on GitHub instead, where you sign in and get the replies.
+- **Share as a file** shares the report as a file named with the day and time, which fits in a Discord message without Nitro.
+- **Copy** puts it on your clipboard.
+
+Nothing leaves the phone unless you send it. After a crash, the next start offers the same, and says when a newer version is out, since it may already fix the crash. You can also report at **https://github.com/ItzSkyeYT/InterTune/issues**. For questions rather than bugs, `Settings > About > Help and support (Via GitHub)` opens the discussions page instead.
 
 Please do not report InterTune bugs to OuterTune. Upstream did not build this app and cannot fix it. If you can reproduce exactly the same thing on plain OuterTune, then it is genuinely their bug and belongs on [their tracker](https://github.com/OuterTune/OuterTune/issues) instead.
 

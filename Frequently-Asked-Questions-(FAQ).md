@@ -69,6 +69,10 @@ No. InterTune is a separate app with its own name and its own signing key, so An
 
 To bring your data across, make a backup in OuterTune at Settings > Backup and restore, then restore that file in InterTune at the same place. InterTune is built on OuterTune 0.10.1, so a backup made by a much newer OuterTune may be turned away with "Could not restore incompatible database".
 
+### Q: Does a backup keep my sign-ins?
+
+Only if you tick them. Since 0.12.8, **Backup** in `Settings > Backup and restore` asks what goes in the file: **Library** (songs, playlists, history and stats), **Settings** (how the app looks and plays) and **Your sign-ins** (YouTube Music and Last.fm). The sign-ins stay out unless you tick them, because anyone with the file could use those accounts. Restoring a backup without sign-ins keeps the ones already on the phone.
+
 ### Q: Which link does Share send?
 
 The first time you share a song or an album, InterTune asks "Which link?":
