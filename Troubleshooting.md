@@ -39,6 +39,7 @@ You will usually see one of these:
 - "Error occurred. Playback stopped"
 - "Error occurred. Playing next", if you turned skipping on
 - "Too many errors. Playback stopped", when several songs fail one after another. The app gives up on purpose at that point rather than racing through the rest of your queue.
+- "Skipped a song not available on YouTube: …", with the song's name. Since 0.12.9 a song YouTube no longer plays is skipped with this note and the music goes on, whether or not skipping is turned on.
 - "Wait to reconnect", which means the app thinks the network dropped and is waiting rather than giving up
 
 Things to try:
@@ -46,9 +47,9 @@ Things to try:
 - **Try a different song.** If nothing plays, the problem is not that song.
 - **If it is a local file**, it may have been moved, renamed or deleted since the last scan. Check with a file manager, then rescan (see below).
 - **Check your connection.** With no network the app waits and retries instead of skipping.
-- **Some songs simply cannot be played.** Tracks that have been taken off YouTube Music, private videos, and some age restricted or region locked songs will fail every time. Logging in under `Settings > Account and sync > Login` can help with content that needs an account.
+- **Some songs simply cannot be played.** Tracks that have been taken off YouTube Music, private videos, and some age restricted or region locked songs will fail every time. Before calling a song gone, InterTune also asks YouTube Music's web player, which still plays some of them. Logging in under `Settings > Account and sync > Login` can help with content that needs an account.
 - **Sharing a link into InterTune** only works for songs that exist on YouTube Music. A plain YouTube video gives you "Failed to play song. Only content accessible on YouTube Music can be played".
-- **Turn on `Settings > Player and audio > Auto skip to next song when error occurs`** so one bad track does not stop the queue.
+- **Turn on `Settings > Player and audio > Auto skip to next song when error occurs`** so a song that fails for another reason does not stop the queue either.
 - **Give the app a song cache.** `Settings > Storage and downloads > Song Cache > Maximum song cache size`. A new install starts at 256 MB, but an install updated from an older version keeps what it had, which is off unless you picked a size. Keeping recently played songs on the phone smooths over patchy connections and some YouTube errors.
 
 If you specifically get "Sign in to confirm you're not a bot" and you are signed in, set `Settings > Player and audio > Use my account to play` to **Only when a song is refused**. YouTube refuses some songs to anonymous requests, and this lets your account ask for those.
