@@ -11,6 +11,7 @@
 **Sound**
 
 - [Playback and audio quality](Playback-and-audio-quality)
+- [Sound quality and lossless](Sound-quality-and-lossless)
 - [Volume and loudness](Volume-and-loudness)
 - [Audio offload](Audio-offload)
 - [Battery use](Battery-use)

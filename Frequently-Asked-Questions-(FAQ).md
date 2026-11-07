@@ -38,6 +38,10 @@ Sign in, and check Settings > Player and audio > **Use my account to play**. You
 
 Your account still has to be one YouTube lets play the song, so an age restricted song needs an account YouTube treats as an adult's. Signed out, InterTune does not try to get past an age check at all.
 
+### Q: Can InterTune play lossless or hi-res audio?
+
+No, because YouTube Music has none: no lossless, hi-res or Dolby Atmos. InterTune can get the best version YouTube offers. Your own FLAC and WAV files play exactly as they are. More on [Sound quality and lossless](Sound-quality-and-lossless).
+
 ### Q: Why can't I modify my synced playlist when I am logged in?
 
 InterTune has two modes for synced playlists, at Settings > Account and sync > Sync mode.

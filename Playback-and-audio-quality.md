@@ -12,6 +12,8 @@ Settings > Player and audio > Audio quality. There are four choices.
 - **High**. Always the best version, including on mobile data.
 - **Low**. Always the smallest version, including on Wi-Fi.
 
+None of them is lossless: YouTube Music has no lossless audio. More on [Sound quality and lossless](Sound-quality-and-lossless).
+
 InterTune does not pick a bitrate of its own. It asks YouTube which versions of that song exist and takes the biggest or the smallest from that list, so what you actually get depends on the song. When two versions are close in size, Auto, High and Low lean towards the Opus one, a format that sounds better for the space it takes. Highest available skips that and always takes the biggest.
 
 While [Battery use](Battery-use) is on **Saver**, songs stream at Low on mobile data, whatever this is set to. If you picked High or Highest available, a line under the row says so.
