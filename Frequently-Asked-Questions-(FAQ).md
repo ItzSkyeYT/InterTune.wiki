@@ -106,7 +106,7 @@ No. InterTune is an Android app, for Android 7.0 or later. There is no iPhone, i
 
 ### Q: Is InterTune free?
 
-Yes: free, with no ads and nothing to buy. If you want to give something back, InterTune has a Ko-fi at [ko-fi.com/intertune](https://ko-fi.com/intertune): cards now, PayPal soon. Donors who agree are thanked in the app and in the [README](https://github.com/ItzSkyeYT/InterTune#donors).
+Yes: free, with no ads and nothing to buy. If you want to give something back, InterTune has a Ko-fi at [ko-fi.com/intertune](https://ko-fi.com/intertune): cards now, PayPal soon. Prefer crypto? Message the owner of [InterTune's Discord](https://discord.gg/68jmqhMjXk). Donors who agree are thanked in the app and in the [README](https://github.com/ItzSkyeYT/InterTune#donors).
 
 ### Q: How can I help?
 
