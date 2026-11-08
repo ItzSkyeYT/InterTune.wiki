@@ -13,6 +13,7 @@
 - [Playback and audio quality](Playback-and-audio-quality)
 - [Sound quality and lossless](Sound-quality-and-lossless)
 - [Volume and loudness](Volume-and-loudness)
+- [Head tracking](Head-tracking)
 - [Audio offload](Audio-offload)
 - [Battery use](Battery-use)
 
