@@ -5,7 +5,7 @@ Audio offload hands the job of decoding and playing your music to a small dedica
 
 Offload is off by default. Leave it off unless you have a reason to want it.
 
-There is one other way it comes on: [Battery use](Battery-use) on **Saver** uses offload by itself, without the switch below, whenever nothing needs InterTune's own sound processing. Saver also comes on with the phone's battery saver, unless you turn that off under Battery use.
+There is one other way it comes on: [Battery use](Battery-use) on **Saver** uses offload by itself, without the switch below, whenever nothing needs InterTune's own sound processing. It waits while USB headphones or another digital cable are plugged in, where offload can go silent with the screen off. Saver also comes on with the phone's battery saver, unless you turn that off under Battery use.
 
 ## Where the setting is
 

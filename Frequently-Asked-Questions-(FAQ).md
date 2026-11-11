@@ -26,6 +26,8 @@ That check is satisfied by a visitor id, which is a token YouTube hands out to s
 
 If you see the bot message, check your connection and restart the app.
 
+Behind a VPN, or on a shared connection, the player may say "YouTube wants a sign-in to play from this network", with **Log in** and **Proxy settings** beside **Retry**. Try without the VPN or on other Wi-Fi first.
+
 If it keeps happening and you are signed in, set Settings > Player and audio > **Use my account to play** to **Only when a song is refused**. YouTube refuses some songs to anonymous requests, and this lets your account ask for those.
 
 ### Q: Age restricted songs, and songs only my account can play, still will not play

@@ -30,7 +30,7 @@ Settings > Updates shows a section called "Available" with a row reading "Versio
 - **Download and install** downloads the new version and asks Android to install it. The first time, Android asks you to allow InterTune to install apps. It never installs anything without you confirming.
 - While Android installs it, a screen called "Installing InterTune 0.12.1" says what is happening. When it is done, InterTune closes by itself and the music stops. Open it again to use the new version.
 - **Open the release page instead** opens the release on GitHub, to read what changed or download the file yourself. Useful if the in-app install does not work on your phone.
-- **Skip this version** hides that version for good. A later version is still offered.
+- **Skip this version** stops the app offering that version by itself, when you open it and in the background. **Check for updates** still offers it when you ask by hand. A later version is offered as usual.
 
 **Download updates automatically** fetches the new version in the background, so it is ready the moment you want it. Android still asks you to confirm the install.
 

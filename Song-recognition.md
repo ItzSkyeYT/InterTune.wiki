@@ -12,27 +12,27 @@ InterTune can name a song that is playing. Shazam recognises it, and InterTune t
 The three tiles:
 
 - **Song around you** opens the What's playing? screen, already listening through the microphone.
-- **Song on this phone** names the song your phone is playing, without leaving the video or app it is in. See below.
+- **Song on this device** names the song your phone is playing, without leaving the video or app it is in. See below.
 - **What's playing?** asks which of the two, then starts it. On Android 9 and older it goes straight to listening around you.
 
-## Around you, or on this phone
+## Around you, or on this device
 
-Under the big button on the What's playing? screen, two buttons pick what it listens to: **Around you**, through the microphone, or **On this phone**, the sound your phone itself is playing. On this phone needs Android 10 or later. It works with headphones in, and in a loud room where the microphone would hear nothing useful.
+Under the big button on the What's playing? screen, two buttons pick what it listens to: **Around you**, through the microphone, or **On this device**, the sound your phone itself is playing. On this device needs Android 10 or later. It works with headphones in, and in a loud room where the microphone would hear nothing useful.
 
-Android only lets an app hear other apps through screen recording, so for On this phone it asks you first. InterTune takes the sound alone, never the picture, and only for that one listen. It leaves out its own music, and some apps do not allow their sound to be recorded at all.
+Android only lets an app hear other apps through screen recording, so for On this device it asks you first. InterTune takes the sound alone, never the picture, and only for that one listen. It leaves out its own music, and some apps do not allow their sound to be recorded at all.
 
 Under those, two cards pick when it stops. **Listen once** names one song, then stops. **Keep listening** keeps going until you stop it, even with the screen off, and lists every song it hears.
 
-## Song on this phone
+## Song on this device
 
 This Quick Settings tile is for a song in a video or in another app, when you do not want to leave it. It needs Android 10 or later.
 
-1. Tap **Song on this phone** while the song plays. The first time, InterTune asks for the microphone permission, which Android wants for the phone's own sound too, and on Android 13 and later for notifications, which is how the song reaches you.
+1. Tap **Song on this device** while the song plays. The first time, InterTune asks for the microphone permission, which Android wants for the phone's own sound too, and on Android 13 and later for notifications, which is how the song reaches you.
 2. The first time only, a short note explains why Android is about to ask to record the screen. Tap **Continue**.
 3. Android asks whether InterTune may start recording or casting. Allow it. The video stays where it is, and a notification shows while InterTune listens. It stops recording as soon as it has the song.
 4. Another notification gives you the song: its name, the artist and "tap to open in InterTune". Tap it to find the song in InterTune, to play it or add it to a playlist.
 
-If the notification says "No song found on this phone", try again while the song is playing. If it says no sound came through from the phone, InterTune heard silence: it leaves its own songs out, and some apps block recording.
+If the notification says "No song found on this device", try again while the song is playing. If it says no sound came through from the device, InterTune heard silence: it leaves its own songs out, and some apps block recording.
 
 ## Settings
 

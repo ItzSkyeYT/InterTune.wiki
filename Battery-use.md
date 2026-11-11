@@ -21,11 +21,11 @@ On screen: "Your library syncs every two hours instead of every half hour, and t
 
 ## Saver
 
-On screen: "Sound effects off, a black theme, fewer frames a second and Low quality on mobile data. Syncs and downloads wait for Wi-Fi." Saver does everything Balanced does, and also:
+On screen: "Sound effects off except the equalizer, a black theme, fewer frames a second and, on Auto, Low quality on mobile data. Syncs and downloads wait for Wi-Fi." Saver does everything Balanced does, and also:
 
-- **Sound effects are off.** That means **Equalizer**, **Spatial audio**, **Fade between tracks** and **Quieter as you walk away**. The volume slider in the player's three dots menu stops at 100%.
-- **Songs go to the phone's low-power audio path.** It is called offload, and Saver uses it whenever nothing needs InterTune's own sound processing. [Audio offload](Audio-offload) says what that is, and what it can break on some phones.
-- **Songs stream at Low quality on mobile data**, whatever **Audio quality** says.
+- **Sound effects are off.** That means **Spatial audio**, **Fade between tracks** and **Quieter as you walk away**. The volume slider in the player's three dots menu stops at 100%. The **Equalizer** is not one of them: it stays on as you set it.
+- **Songs go to the phone's low-power audio path.** It is called offload, and Saver uses it whenever nothing needs InterTune's own sound processing, so not while the equalizer is on. It also waits while USB headphones or another digital cable are plugged in, where that path can go silent once the screen is off. [Audio offload](Audio-offload) says what that is, and what it can break on some phones.
+- **Songs stream at Low quality on mobile data when Audio quality is on Auto.** **High** and **Highest available** stay as you chose them.
 - **Downloads wait for Wi-Fi.** Saver acts as if **Download on Wi-Fi only** were on. The library sync waits for Wi-Fi too, and for six hours after the last one.
 - **The app turns dark, in pure black.** That happens even if you picked the light theme, because on an OLED screen black uses the least power.
 - **The screen draws fewer frames a second.** It is held to its slowest speed that is still 30 frames a second or more: 60 on most phones, and 30 on screens that can go that low.
@@ -39,7 +39,7 @@ On screen: "Sound effects off, a black theme, fewer frames a second and Low qual
 
 Battery use never rewrites a setting. It only changes what the app does while it is on, so leaving Saver gives back every effect, quality and style exactly as you set them.
 
-While Saver holds a setting, the row says so. **Dark theme**, **Pure black**, **Equalizer**, **Spatial audio**, **Fade between tracks** and **Quieter as you walk away** are greyed out, with this line under them: Set by "Battery use" while it is on "Saver". So is **Download on Wi-Fi only**, if you had it off. **Audio quality**, **Player background style**, **Liquid glass** and **Maximum song cache size** get a line of their own whenever Saver changes what they do.
+While Saver holds a setting, the row says so. **Dark theme**, **Pure black**, **Spatial audio**, **Fade between tracks** and **Quieter as you walk away** are greyed out, with this line under them: Set by "Battery use" while it is on "Saver". So is **Download on Wi-Fi only**, if you had it off. **Audio quality** (on Auto), **Player background style**, **Liquid glass** and **Maximum song cache size** get a line of their own whenever Saver changes what they do.
 
 ## Follow the phone's battery saver
 
@@ -47,7 +47,7 @@ While Saver holds a setting, the row says so. **Dark theme**, **Pure black**, **
 
 While Android's own battery saver is on, InterTune runs on Saver, whatever you picked, and a line on the Battery use page says so. When the phone's battery saver goes off, your own pick comes back. Turn this switch off to keep your pick even while the phone saves battery.
 
-So if the app suddenly turned dark, or the equalizer stopped working, check whether the phone's battery saver is on.
+So if the app suddenly turned dark, or spatial audio stopped working, check whether the phone's battery saver is on.
 
 Two things follow Android's battery saver directly, with this switch on or off: the **Gradient** background stops taking its colours from the artwork, and karaoke style lyrics light whole lines instead of one word at a time.
 

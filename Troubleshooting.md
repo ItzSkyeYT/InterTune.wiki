@@ -41,6 +41,8 @@ You will usually see one of these:
 - "Too many errors. Playback stopped", when several songs fail one after another. The app gives up on purpose at that point rather than racing through the rest of your queue.
 - "Skipped a song not available on YouTube: …", with the song's name. Since 0.12.9 a song YouTube no longer plays is skipped with this note and the music goes on, whether or not skipping is turned on.
 - "Wait to reconnect", which means the app thinks the network dropped and is waiting rather than giving up
+- "YouTube wants a sign-in to play from this network" when you are signed out, or "YouTube has temporarily stopped serving music to this internet connection" when you are signed in. VPNs and shared connections often get this, and it can clear by itself. **Log in** (when signed out) and **Proxy settings** sit beside **Retry**, but the first thing to try is no VPN, or other Wi-Fi or mobile data.
+- "What came back for this song is not audio". Something on the connection, like a VPN or an ad blocker, is answering in YouTube's place.
 
 Things to try:
 
@@ -71,7 +73,8 @@ There is more detail on the three kinds of download folder in [Downloading songs
 - **Grant storage permission.** If your library shows "Storage permissions is required for local media. Click to grant permission.", tap it and allow access. Without it the scanner cannot see anything. Tapping the banner also hides it, so if it disappeared and you did not actually grant anything, close and reopen the app to get it back.
 - **`Enable local media` must be on** in `Settings > Local media`.
 - **Check the folders.** `Settings > Local media > Configure scan locations…`. Make sure the folder is in the include list and is not sitting inside an excluded one. Subfolders are always included.
-- **A scan folder cannot be inside a download folder.** The app refuses it with "Invalid selection. A scan folder cannot be a subdirectory of the download folder, or the download folder itself".
+- **A scan folder cannot hold or sit inside a download folder or an extra import folder.** The app refuses it and says which folder is in the way, for example "This folder holds one of your extra import folders (…), so it cannot be a scan folder".
+- **No folder picker?** Some phones have no app to pick a folder with. InterTune says "No file picker here. Install a file manager app." and carries on, where it used to close.
 - **Hidden folders are skipped.** Anything whose name starts with a dot is ignored, and any folder holding a `.nomedia` file is skipped along with everything inside it.
 - **The file has to look like audio to Android.** A handful of extra extensions are accepted on top of that: `dsf`, `dff`, `xm`, `mod`, `tta`, `ape` and `wv`, plus `opus` on Android 9 and older. Playlist files such as `.m3u` are not songs and are skipped.
 - **Changed the tags and still seeing the old ones?** An ordinary scan does not reload information for songs the app already has. Tick "Rescan the entire library and reload all songs' metadata" and scan again. On a big library this takes a while.
@@ -83,7 +86,7 @@ More on scanning is in [Local media](https://github.com/ItzSkyeYT/InterTune/wiki
 ## The app looks wrong after an update
 
 - **Close it fully and open it again.** Some settings only apply on a fresh start, and the app tells you so with "An app restart is required for changes to take effect".
-- **Dark all of a sudden, or the equalizer stopped?** That is **Saver**, in `Settings > Battery use`. It also comes on by itself while the phone's battery saver is on, unless **Follow the phone's battery saver** is off. Nothing you set is changed: leave Saver and it all comes back. More in [Battery use](Battery-use).
+- **Dark all of a sudden, or spatial audio stopped?** That is **Saver**, in `Settings > Battery use`. It also comes on by itself while the phone's battery saver is on, unless **Follow the phone's battery saver** is off. Nothing you set is changed: leave Saver and it all comes back. More in [Battery use](Battery-use).
 - **A button gone from the player?** `Settings > Look and feel > Pinned buttons` picks which of share, lyrics, the sleep timer and like stay on it, and **Reset to default** brings back the ones you started with.
 - **Check the appearance settings.** They all live in `Settings > Look and feel`: **Player background style**, **Liquid glass**, **Group the player buttons** (greyed out until Liquid glass is on) and **Glass intensity** (hidden until Liquid glass is on, which catches people out).
 - **Blurry, wrong sized or missing album art**: `Settings > Storage and downloads > Image Cache > Clear image cache`. It will be downloaded again.
@@ -96,7 +99,7 @@ With two InterTune apps on the phone, like InterTune and InterTune Preview, YouT
 
 ## Reporting a bug
 
-From inside the app, `Settings > About > Submit a bug report (Via GitHub)` opens **Report a problem**: the last thing that went wrong, as the app noted it, with what led up to it and what the connection, battery and playback were like. Since 0.12.8 you do not need GitHub to send it:
+From inside the app, `Settings > About > Report a problem` shows the last thing that went wrong, as the app noted it, with what led up to it and what the connection, battery and playback were like. A failed backup, import, export, song recognition or cast shows up there too, with what went wrong. Since 0.12.8 you do not need GitHub to send it:
 
 - **Send to InterTune** sends the report for you. With **Anonymous**, no account is needed: add what happened and, if you like, how to reach you (only the InterTune team sees that), and you get a link to follow it on GitHub. Some reports go on GitHub only once someone has looked at them. With **GitHub account** it opens the bug form on GitHub instead, where you sign in and get the replies.
 - **Share as a file** shares the report as a file named with the day and time, which fits in a Discord message without Nitro.

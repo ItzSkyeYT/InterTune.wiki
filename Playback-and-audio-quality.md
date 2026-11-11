@@ -8,19 +8,19 @@ Everything here is in Settings > Player and audio, unless it says otherwise.
 Settings > Player and audio > Audio quality. There are four choices.
 
 - **Highest available**. Always the biggest version YouTube offers for that song, on any connection.
-- **Auto**. This is what you get if you never touch the setting. On Wi-Fi it takes the best version of the song. On mobile data it takes the smallest one, to save your data. (To be exact, it goes by whether your phone counts the connection as one that costs data, so a Wi-Fi network you have marked as metered counts as mobile data here.)
+- **Auto**. This is what you get if you never touch the setting. On Wi-Fi it takes the best version of the song. On mobile data it takes a middle one, better than the smallest and still light on data. (To be exact, it goes by whether your phone counts the connection as one that costs data, so a Wi-Fi network you have marked as metered counts as mobile data here.) A song you first played on mobile data is fetched again at full quality once you play it on Wi-Fi.
 - **High**. Always the best version, including on mobile data.
 - **Low**. Always the smallest version, including on Wi-Fi.
 
 None of them is lossless: YouTube Music has no lossless audio. More on [Sound quality and lossless](Sound-quality-and-lossless).
 
-InterTune does not pick a bitrate of its own. It asks YouTube which versions of that song exist and takes the biggest or the smallest from that list, so what you actually get depends on the song. When two versions are close in size, Auto, High and Low lean towards the Opus one, a format that sounds better for the space it takes. Highest available skips that and always takes the biggest.
+InterTune does not pick a bitrate of its own. It asks YouTube which versions of that song exist and takes the biggest, a middle one or the smallest from that list, so what you actually get depends on the song. Opus sounds better than AAC for the space it takes, so where two versions are close in size, Auto on Wi-Fi, High and Highest available take the Opus one, and Low leans that way too.
 
-While [Battery use](Battery-use) is on **Saver**, songs stream at Low on mobile data, whatever this is set to. If you picked High or Highest available, a line under the row says so.
+While [Battery use](Battery-use) is on **Saver**, Auto streams at Low on mobile data, and a line under the row says so. High and Highest available stay as you chose them.
 
 This only affects songs streamed from YouTube. Files already on your phone play exactly as they are.
 
-The same setting decides the quality of a download, at the moment you download it. On Auto that means a download started on mobile data is a small one. A song downloaded while the setting was on Low stays Low. Delete it and download it again to change that.
+The same setting decides the quality of a download, at the moment you download it. On Auto that means a download started on mobile data is a middle one, not the best. A song downloaded while the setting was on Low stays Low. Delete it and download it again to change that.
 
 ## Audio normalization
 

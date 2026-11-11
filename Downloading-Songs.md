@@ -15,7 +15,7 @@ The settings for all of this are in Settings > Storage and downloads, under the 
 2. **External downloads.** A folder on your normal storage (internal storage or an SD card) that you pick under **Set external download folder…**. You can open it with any file manager. Once the folder is set, each new download moves into it when the downloads under way have finished. Songs you downloaded before you set the folder stay in internal storage until you move them, as described below. The folder also holds any files you copy in yourself. InterTune writes into this folder and deletes files from it, so give it an empty folder used for nothing else.
 3. **Extra import folders.** Folders InterTune only reads songs from, set under **Configure extra import locations…** in the Advanced section. It never adds or changes files there, with one exception: if you tap **Remove download** on a song that lives in one of these folders, the file itself is deleted.
 
-InterTune will not accept a download folder that clashes with your local media scan folders. If you get "Invalid selection", pick a different one.
+InterTune will not accept a download folder or an extra import folder that overlaps a local media scan folder. It says so, for example "This folder is part of a scan folder, so it cannot be the download folder", and you pick a different one.
 
 The size of your internal downloads is shown straight away. Tap **Tap to calculate download size** to work out the other two, which can take a moment on a large library.
 
@@ -43,7 +43,7 @@ There is also an automatic pass. With Settings > Local media > **Scan automatica
 
 ## Moving internal downloads to the external folder
 
-New downloads move into the external folder by themselves once it is set, so this is for the songs you downloaded before that. First set an external download folder. Then, under Settings > Storage and downloads > Advanced, tap **Migrate downloads to external storage…**. This moves every internal download into that folder, and it cannot be undone. It can take a while on a big library, so leave the app alone until it finishes.
+New downloads move into the external folder by themselves once it is set, so this is for the songs you downloaded before that. First set an external download folder. Then, under Settings > Storage and downloads > Advanced, tap **Migrate downloads to external storage…**. This moves every internal download into that folder, and it cannot be undone. It can take a while on a big library, so keep InterTune open until it finishes. You can leave the page meanwhile, and songs already in your queue keep playing offline.
 
 ## Importing files from yt-dlp or anywhere else
 
