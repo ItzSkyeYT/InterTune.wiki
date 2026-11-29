@@ -6,7 +6,11 @@
 - [Music library](Music-library)
 - [Local media](Local-Media)
 - [Downloading songs](Downloading-Songs)
+- [Backup and import](Backup-and-import)
 - [Song recognition](Song-recognition)
+- [Listen together](Listen-together)
+- [Scrobbling](Scrobbling)
+- [InterTune Recap](InterTune-Recap)
 
 **Sound**
 
@@ -16,6 +20,7 @@
 - [Head tracking](Head-tracking)
 - [Audio offload](Audio-offload)
 - [Battery use](Battery-use)
+- [Casting and AirPlay](Casting-and-AirPlay)
 
 **Look and layout**
 

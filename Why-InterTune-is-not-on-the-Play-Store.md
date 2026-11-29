@@ -11,6 +11,8 @@ InterTune plays music from YouTube Music in its own app, with its own player, do
 
 Android asks once whether the app you downloaded it with may install apps. Say yes, and the next time it goes straight through.
 
+If Android blocks InterTune because its developer isn't registered with Google, "Android won't install it?" in the [README](https://github.com/ItzSkyeYT/InterTune#download) has the steps to allow it.
+
 ## The InterTune apps on the Play Store are not ours
 
 Apps called InterTune on Google Play and on other APK sites are other companies' apps, with ads. They have nothing to do with this one. InterTune has no ads and no tracking, and it is only ever published in the places above.
@@ -26,4 +28,4 @@ InterTune can check GitHub for a new version itself, download it and hand it to 
 
 ## Google's developer registration
 
-From 2027 Google wants Android phones to install only apps from developers registered with it, even apps that never go near the Play Store. InterTune will not register: it would tie the app to an ID handed to Google. [InterTune stands with Keep Android Open](https://keepandroidopen.org/), which explains what is planned and what you can do.
+From 2027 Google wants Android phones to install only apps from developers registered with it, even apps that never go near the Play Store. Phones in Brazil, Indonesia, Singapore and Thailand already do this. InterTune will not register: it would tie the app to an ID handed to Google. [InterTune stands with Keep Android Open](https://keepandroidopen.org/), which explains what is planned and what you can do.

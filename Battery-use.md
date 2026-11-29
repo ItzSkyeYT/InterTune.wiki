@@ -28,9 +28,10 @@ On screen: "Sound effects off except the equalizer, a black theme, fewer frames 
 - **Songs stream at Low quality on mobile data when Audio quality is on Auto.** **High** and **Highest available** stay as you chose them.
 - **Downloads wait for Wi-Fi.** Saver acts as if **Download on Wi-Fi only** were on. The library sync waits for Wi-Fi too, and for six hours after the last one.
 - **The app turns dark, in pure black.** That happens even if you picked the light theme, because on an OLED screen black uses the least power.
-- **The screen draws fewer frames a second.** It is held to its slowest speed that is still 30 frames a second or more: 60 on most phones, and 30 on screens that can go that low.
+- **The screen draws fewer frames a second.** On Android 14 and older, it is held to its slowest speed that is still 30 frames a second or more: 60 on most phones, and 30 on screens that can go that low. On Android 15 and newer, that's only while nothing moves. Scrolling runs at the screen's full speed since 0.13.
 - **Liquid glass is drawn still.** Its panels keep their places, as frosted panes that no longer blur what scrolls behind them.
 - **Living blur is drawn as Blur.** On Android 11 and older, which have no Blur, it is drawn as **Gradient**.
+- **Word-by-word lyrics light whole lines.** Only when you pick Saver yourself, not when it comes on with the phone's battery saver.
 - **The playing bars stand still.**
 - **Home's own rows wait for you.** They are only built again when you pull down on Home.
 - **A song cache, if you never chose one.** If **Maximum song cache size** is off because no size was ever picked, Saver keeps 512 MB of the songs you play, so playing one again does not stream it again. This starts the next time the app opens.
@@ -45,11 +46,9 @@ While Saver holds a setting, the row says so. **Dark theme**, **Pure black**, **
 
 **Settings > Battery use > Follow the phone's battery saver**. On by default.
 
-While Android's own battery saver is on, InterTune runs on Saver, whatever you picked, and a line on the Battery use page says so. When the phone's battery saver goes off, your own pick comes back. Turn this switch off to keep your pick even while the phone saves battery.
+While Android's own battery saver is on, InterTune runs on Saver, whatever you picked, and a line on the Battery use page says so. The first two times that happens, a short note says what pauses, with a button to Battery use. When the phone's battery saver goes off, your own pick comes back. Turn this switch off to keep your pick even while the phone saves battery.
 
 So if the app suddenly turned dark, or spatial audio stopped working, check whether the phone's battery saver is on.
-
-Two things follow Android's battery saver directly, with this switch on or off: the **Gradient** background stops taking its colours from the artwork, and karaoke style lyrics light whole lines instead of one word at a time.
 
 ---
 

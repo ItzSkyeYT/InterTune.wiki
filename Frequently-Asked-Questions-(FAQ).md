@@ -18,7 +18,7 @@ InterTune adds another client, an Apple Vision Pro headset. YouTube does not dem
 
 Upstream OuterTune still has this. They stopped supporting YouTube Music in February 2026 and marked the error Won't Fix. Their tracking issue is [OuterTune#735](https://github.com/OuterTune/OuterTune/issues/735), which is on upstream's own tracker, not this fork's.
 
-If you are on InterTune and still see this, please report it at [InterTune issues](https://github.com/ItzSkyeYT/InterTune/issues) and say which song it was and what Settings > Player and audio > Audio quality is set to. InterTune is a one person hobby fork, so a reply may take a while.
+If you are on InterTune and still see this, please report it at [InterTune issues](https://github.com/ItzSkyeYT/InterTune/issues) and say which song it was and what Settings > Player and audio > Audio quality is set to. InterTune is made in spare time, so a reply may take a while.
 
 ### Q: I get "Sign in to confirm you're not a bot"
 
@@ -46,20 +46,21 @@ No, because YouTube Music has none: no lossless, hi-res or Dolby Atmos. InterTun
 
 ### Q: Why can't I modify my synced playlist when I am logged in?
 
-InterTune has two modes for synced playlists, at Settings > Account and sync > Sync mode.
+Check Settings > Account and sync > Sync mode.
 
-- "Read write (Also allow changes to remote content)" lets you change synced playlists. This is the default.
-- "Read only (View remote content)" blocks all changes to synced playlists.
+- "View and change the account's YouTube Music library (read and write)" lets you change synced playlists. This is the default.
+- "View the account's YouTube Music library (read only)" blocks all changes to synced playlists.
+- "Off" only stops the sync that runs by itself. What you can change stays as it was before.
 
-If you are already on read write and still cannot edit it, the playlist itself is probably not editable. Some YouTube Music playlists cannot be changed by you at all, for example the ones YouTube builds for you.
+If you are already on read and write and still cannot edit it, the playlist itself is probably not editable. Some YouTube Music playlists cannot be changed by you at all, for example the ones YouTube builds for you.
 
-For more about the different kinds of playlist, see [Music library](https://github.com/ItzSkyeYT/InterTune/wiki/Music-library#playlist-types).
+For more about the different kinds of playlist, see [Music library](Music-library#playlist-types).
 
-### Q: How do I scrobble music to LastFM, LibreFM, ListenBrainz or GNU FM?
+### Q: How do I scrobble music to Last.fm, ListenBrainz, LibreFM or GNU FM?
 
-Last.fm is built in. In Settings > Account and sync, tap **Connect a Last.fm account** and approve InterTune on Last.fm's own page, so your password never goes through the app. **Scrobble what I play**, on once you are connected, sends finished songs to your Last.fm history. Last.fm counts a song once half of it, or four minutes, has played. A copy of InterTune built by someone else may say "Not available in this build" there instead.
+Last.fm is built in, and since 0.13 ListenBrainz is too. Connect either one, or both, in Settings > Account and sync. [Scrobbling](Scrobbling) has the steps and says what is sent.
 
-For LibreFM, ListenBrainz or GNU FM, use a separate scrobbler app that watches whatever is playing on your phone. [Pano Scrobbler](https://play.google.com/store/apps/details?id=com.arn.scrobble) is one option.
+For LibreFM or GNU FM, use a separate scrobbler app that watches whatever is playing on your phone. [Pano Scrobbler](https://play.google.com/store/apps/details?id=com.arn.scrobble) is one option.
 
 ### Q: Why is InterTune not showing in Android Auto?
 
@@ -77,7 +78,7 @@ To bring your data across, make a backup in OuterTune at Settings > Backup and r
 
 ### Q: Does a backup keep my sign-ins?
 
-Only if you tick them. Since 0.12.8, **Backup** in `Settings > Backup and restore` asks what goes in the file: **Library** (songs, playlists, history and stats), **Settings** (how the app looks and plays) and **Your sign-ins** (YouTube Music and Last.fm). The sign-ins stay out unless you tick them, because anyone with the file could use those accounts. Restoring a backup without sign-ins keeps the ones already on the phone.
+Only if you tick them. Since 0.12.8, **Backup** in `Settings > Backup and restore` asks what goes in the file: **Library** (songs, playlists, history and stats), **Settings** (how the app looks and plays), **Playlist photos** (the covers you picked from your phone) and **Your sign-ins** (YouTube Music, Last.fm and, since 0.13, ListenBrainz). The sign-ins stay out unless you tick them, because anyone with the file could use those accounts. Restoring a backup without sign-ins keeps the ones already on the phone.
 
 ### Q: Which link does Share send?
 
@@ -100,7 +101,7 @@ It is the intersection of the two apps it comes from: InnerTune ∩ OuterTune. I
 
 ### Q: Who makes InterTune?
 
-Mel Boro (ItzSkyeYT on GitHub), as a one person project, with help from the people who translate it and report what breaks.
+Mel Boro (ItzSkyeYT on GitHub), with help from the people who [send code](https://github.com/ItzSkyeYT/InterTune#contributors), translate it and report what breaks.
 
 ### Q: Is there an iPhone or computer version?
 
@@ -108,7 +109,7 @@ No. InterTune is an Android app, for Android 7.0 or later. There is no iPhone, i
 
 ### Q: Is InterTune free?
 
-Yes: free, with no ads and nothing to buy. If you want to give something back, you can donate on InterTune's Ko-fi at [ko-fi.com/intertune](https://ko-fi.com/intertune): cards now, PayPal soon. Prefer crypto? Message the owner of [InterTune's Discord](https://discord.gg/68jmqhMjXk). Donors who agree are thanked in the app and in the [README](https://github.com/ItzSkyeYT/InterTune#donors).
+Yes: free, with no ads and nothing to buy. If you want to give something back, you can donate on InterTune's Ko-fi at [ko-fi.com/intertune](https://ko-fi.com/intertune), by card or PayPal, or through [GitHub Sponsors](https://github.com/sponsors/ItzSkyeYT). Prefer crypto? Message the owner of [InterTune's Discord](https://discord.gg/68jmqhMjXk). Donors who agree are thanked in the app and in the [README](https://github.com/ItzSkyeYT/InterTune#donors).
 
 ### Q: How can I help?
 
@@ -120,3 +121,45 @@ Yes: free, with no ads and nothing to buy. If you want to give something back, y
 ### Q: Do I need to sign in?
 
 No, everything works without an account. Signing in is optional, and there is a small chance that YouTube restricts or closes an account used with InterTune.
+
+### Q: Does Last.fm still work after 1 December 2026?
+
+Yes. Scrobbling and now playing stay free, and your account stays connected. Only Last.fm's similar songs need a paid plan from that day, so similar songs come from YouTube alone.
+
+### Q: How do I listen with friends?
+
+With [Listen together](Listen-together), since 0.13. Tap **Listen together** on Home or in the player's three dots menu, tap **Start a room**, and share its link, code or QR code. Everyone needs InterTune 0.13 and Android 8 or newer.
+
+### Q: Can I cast to a TV, a speaker or AirPlay?
+
+Yes: to Chromecasts and Google TV, DLNA TVs and speakers, FCast receivers, and since 0.13 AirPlay speakers. HomePods, newer Apple TVs and Macs aren't in the list yet, because they don't play what InterTune sends. [Casting and AirPlay](Casting-and-AirPlay) has more.
+
+### Q: Can I download songs as MP3, or to a folder?
+
+Yes, since 0.13 as MP3, M4A, FLAC or WAV, with the title, artist and cover inside. Only WAV can't hold a cover. First set Settings > Storage and downloads > **Where downloads go** to **In a folder**, then pick a **File format**. More on [Downloading songs](Downloading-Songs).
+
+For songs you've already downloaded, use **Export to folder** in their menu.
+
+### Q: How do I block an artist, or stop a song from coming back?
+
+**Block artist** and **Don't play this song** are in a song's menu, since 0.13. What each one does, and how to undo it, is on [Music library](Music-library#blocking-an-artist).
+
+### Q: What is InterTune Recap, and when does it come out?
+
+It's your year in music, worked out on your phone without uploading your listening. It opens from 2 December. More on [InterTune Recap](InterTune-Recap).
+
+### Q: Why can't I see the download progress or the sleep timer's countdown?
+
+They are notifications, and Android 13 and newer only show them if you allow InterTune to send notifications. [Troubleshooting](Troubleshooting#no-download-progress-or-sleep-timer-countdown) says where to allow them.
+
+### Q: Why are the songs on my phone missing, or not playing?
+
+InterTune needs Android's permission to read your music. Allow **Music and audio** (**Files and media** or **Storage** on Android 12 and older) in Android's settings for InterTune, under Permissions, then scan again in Settings > Local media. More on [Local media](Local-Media#allowing-access-to-your-music).
+
+### Q: How do I change the app's language?
+
+Settings > Library and content > **App language**, since 0.13. It switches the whole app straight away. Languages still mostly in English say "Partly translated", and anyone can help with them on [Weblate](https://hosted.weblate.org/engage/intertune/). **YouTube Music language**, under it, is the language YouTube's own titles come in.
+
+### Q: Can I bring my music from Metrolist, Spotify or another app?
+
+Yes. Settings > Backup and restore has **Import from Metrolist**, for a whole Metrolist library since 0.13, and **Import from another app**, for playlists from Spotify, Apple Music and others. [Backup and import](Backup-and-import) has the steps.

@@ -64,7 +64,7 @@ Two other messages you might see:
 
 Open the player, tap the three dots button, and there is a slider with a speaker icon at the top of the menu that appears. This is InterTune's own volume, separate from your phone's volume buttons. The two multiply together.
 
-The slider goes up to four times normal volume, which is +12 dB. There is a small mark on the bar at the 100% point so you can find normal by feel, and the bar fills in a different colour past that mark, because past it the app is making the sound louder rather than just turning it down.
+The slider goes up to four times normal volume, which is +12 dB. There is a small mark on the bar at the 100% point so you can find normal by feel: since 0.13 the bar rests on it when you drag close to it, with a click if [Vibration](Player-appearance#vibration) is on. The bar fills in a different colour past that mark, because past it the app is making the sound louder rather than just turning it down.
 
 It exists because of the side effect described earlier. Levelling only ever turns things down, so with it on, playback sits below full volume. The boost is how you get that back for a quiet track, a quiet pair of headphones, or a noisy bus. A limiter turns the volume down for a moment when a loud peak comes, so the boost does not distort. Even so, the app is making a finished recording louder than it was made to be, so a big boost reshapes loud music a little and will not sound as good as the original. Use it when you need it, not as a default.
 

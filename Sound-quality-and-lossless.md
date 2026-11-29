@@ -12,6 +12,8 @@ To always get the best version YouTube has, set **Settings > Player and audio > 
 
 To see what the song playing actually gets, open the player's three dots button > **Signal path**: the first row shows its format and bitrate.
 
-For lossless, play your own files: FLAC and WAV on your phone play exactly as they are, and ALAC with the FFmpeg decoders of the full build (see [Local media](Local-Media)).
+For lossless, play your own files: FLAC and WAV on your phone play exactly as they are. ALAC needs the full build's FFmpeg decoders, and that build isn't published (see [Local media](Local-Media)).
+
+Saving your downloads as FLAC or WAV doesn't make them lossless: [File format](Downloading-Songs#file-format) says what each choice does.
 
 The equalizer, spatial audio and the other effects change how a song sounds. They cannot add detail the stream does not have.

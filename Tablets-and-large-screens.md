@@ -10,7 +10,7 @@ Android measures screens in a unit called dp. It ignores how many pixels the scr
 - **Wide window.** The window is at least 600 dp across right now. Most phones pass this the moment you turn them sideways.
 - **Tablet.** The *shorter* side of the screen is at least 600 dp, and the device is in landscape. Standing a tablet upright switches this off again, on purpose.
 
-The tablet check is what gives you the two pane player. The wide window check only affects the background and some spacing.
+The tablet check is what gives you the two pane player. The wide window check only affects some spacing.
 
 ## The player on a tablet
 
@@ -22,7 +22,7 @@ The right half is the queue, under a heading that says **Songs**. It is the same
 
 - The song playing right now is highlighted. Tap it to pause or resume, tap any other song to jump to it.
 - Drag a song by the handle on its right to move it up or down.
-- Swipe a song sideways, either direction, to take it out of the queue.
+- Swipe a song sideways, either direction, and let go to take it out of the queue. **Undo** brings it back.
 - The padlock button in the **Songs** header locks the list. While it is locked, dragging and swiping both stop working, which helps if you keep knocking songs out by accident. It is the same padlock as the one in the slide up queue, so locking in one place locks in both.
 - Every song has its own three dot menu.
 
@@ -40,19 +40,17 @@ In landscape, opening the player hides the bar at the top of the screen and the 
 
 While the bars are hidden and music is actually playing, the screen is kept awake. Pause and it turns off as normal, so a paused player left in landscape overnight will not sit there burning battery. The lyrics view is the exception: it holds the screen awake whether or not anything is playing.
 
-## The background on wide screens
+## The background on tablets
 
 **Settings > Look and feel > Player background style** offers **Follow theme**, **Gradient**, **Blur** and **Living blur**. **Blur** only appears in the list on Android 12 and newer.
 
-On a wide screen, **Blur** is quietly swapped for **Gradient**. The blur is drawn from a tiny 100 pixel copy of the cover art stretched to fill the window. On a phone the blurring hides that. On a tablet there is far more window to stretch into, and the square cover gets squashed sideways to fit as well, so it comes out blocky instead of soft. The gradient is built from the colours in the cover itself, so there is nothing to pixelate.
+On a tablet, meaning a screen at least 600 dp across its shorter side, **Blur** is quietly swapped for **Gradient**. The blur is drawn from a tiny 100 pixel copy of the cover art stretched to fill the window. On a phone the blurring hides that. On a tablet there is far more window to stretch into, and the square cover gets squashed sideways to fit as well, so it comes out blocky instead of soft. The gradient is built from the colours in the cover itself, so there is nothing to pixelate.
 
-Your choice is not overwritten. If you picked **Blur**, a phone in portrait still shows blur. A phone turned sideways is already a wide window, so it gets the gradient too.
-
-Worth knowing, and this one is not just tablets: while battery saver is on, InterTune does not read the colours out of the cover art. The gradient then has nothing to draw with, so you get a plain background instead.
+Your choice is not overwritten. If you picked **Blur**, a phone still shows blur, both upright and turned sideways (before 0.13, sideways it got the gradient).
 
 ## Force tablet UI
 
-**Settings > Look and feel > Force tablet UI**, described on screen as "Enable a landscape interface that is optimized for larger screens regardless of the current screen size". It is off by default.
+**Settings > Look and feel > Force tablet UI**. It is off by default.
 
 Turn it on and an ordinary phone will use the tablet layout, meaning the two pane player with the queue beside it.
 
@@ -67,7 +65,7 @@ On a real tablet you do not need this setting. The app already treats it as a ta
 
 ## The tabs move to the side
 
-Separate from everything above: once the window is really wide, roughly 840 dp and up, the row of tabs along the bottom of the app moves to a vertical strip down the side, with the app icon at the top. Tablets clear that width, and so do large phones turned sideways. This is automatic and has nothing to do with Force tablet UI.
+Separate from everything above: once the window is really wide, roughly 840 dp and up, or on a phone turned sideways, the row of tabs along the bottom of the app moves to a vertical strip down the side, with the app icon at the top. This is automatic and has nothing to do with Force tablet UI.
 
 ---
 

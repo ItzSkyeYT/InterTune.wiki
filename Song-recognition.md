@@ -23,6 +23,16 @@ Android only lets an app hear other apps through screen recording, so for On thi
 
 Under those, two cards pick when it stops. **Listen once** names one song, then stops. **Keep listening** keeps going until you stop it, even with the screen off, and lists every song it hears.
 
+If you refuse the microphone, your music keeps playing, and a line under the button opens Android's settings so you can allow it.
+
+## With no connection
+
+Since 0.13, song recognition works offline. With no connection, InterTune keeps what it heard, as the fingerprint your phone makes of it and never the sound. Once you're back online, it names the songs, sends you one notification, and adds them to **What you have heard** at the time you heard them. Until then, that list says "Waiting for a connection".
+
+## What you have heard
+
+The clock button at the top of the What's playing? screen opens **What you have heard**, every song it has named. Each one has its cover and its menu, like a song in any other list.
+
 ## Song on this device
 
 This Quick Settings tile is for a song in a video or in another app, when you do not want to leave it. It needs Android 10 or later.
@@ -43,7 +53,7 @@ The rest is in Settings > Song recognition:
 - **Add matches to the playlist**: while you listen from a playlist, a song it is sure about is added without asking. Songs it is unsure about are never added.
 - **Keep the screen on while listening**. Listening carries on with the screen off either way.
 - **How long to listen**.
-- **Clear** forgets the songs recognised so far.
+- **Clear** empties **What you have heard** and stops any listening. Songs you saved as a playlist stay.
 
 ---
 

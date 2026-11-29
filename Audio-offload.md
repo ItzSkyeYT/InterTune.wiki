@@ -20,7 +20,7 @@ Offload needs Android 10 or newer to work at all. Opus, which is the format Inte
 InterTune adjusts the sound in a short chain of steps that run after a song has been decoded. Offload takes the decoding out of the app, so that chain is never built and none of it runs. So while any of these is in use, InterTune plays the song the normal way, even with offload switched on:
 
 - "Skip silence" (Settings > Player and audio > Skip silence)
-- a speed or pitch other than normal, from the sliders behind "Advanced" in the player menu
+- a speed or pitch other than normal, set in "Tempo and Pitch" in the player menu, or with "Varispeed" on
 - the "Equalizer" in Settings > Player and audio
 - "Spatial audio" and "Fade between tracks"
 - a sleep timer that is counting down
@@ -30,7 +30,7 @@ They all keep working, and offload takes over again once they are off.
 ## What you lose by turning it on
 
 - **Volume above 100%.** The volume bar in the player menu can be dragged past the mark for normal volume, up to four times the normal level. Everything past the mark is the app making the audio itself louder. With offload on, the bar still moves but the sound stops getting louder at the mark. There is nowhere else for that boost to happen, because Android's own volume control cannot go above 100%. On Battery use's Saver, the bar stops at the mark.
-- **Your phone's own equalizer and other sound effects.** Offload and sound effects do not get along. The system equalizer (the "Equalizer" button in the player menu) and add-ons like Dirac may stop applying, or the phone may quietly refuse to offload at all. If an effect you rely on goes silent, offload is the first thing to suspect.
+- **Your phone's own equalizer and other sound effects.** Offload and sound effects do not get along. The phone's equalizer, an equalizer app and add-ons like Dirac may stop applying, or the phone may quietly refuse to offload at all. If an effect you rely on goes silent, offload is the first thing to suspect. InterTune's own "Equalizer" is not one of them: it keeps working, and InterTune skips offload while it is on.
 
 ## What still works
 
