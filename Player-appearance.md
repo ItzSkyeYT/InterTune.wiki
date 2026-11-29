@@ -69,7 +69,9 @@ Repeat and shuffle stand on a lit box when they are on. The plain icon means off
 
 **Settings > Look and feel > Pinned buttons**
 
-Picks which of **Share**, **Lyrics**, **Sleep timer**, **Like** and **Cast** stay on the player, and where. Since 0.13 each place on the player is drawn as a box, and the buttons that aren't on the player are under **Not shown**.
+Picks which buttons stay on the player, and where. They can be **Share**, **Lyrics**, **Sleep timer**, **Like** and **Cast** and, since 0.13, almost any entry of the player's three dots menu: **Start radio**, **Add to queue**, **Add to playlist**, **Remove from playlist**, **Download**, **Add to library**, **View artist**, **View album**, **Open file location**, **Details**, **Equalizer**, **Tempo and Pitch**, **Signal path**, **Recentre** and, from Android 8, **Listen together**. Since 0.13 each place on the player is drawn as a box, and the buttons that aren't on the player are under **Not shown**.
+
+A button that can't do anything for the song playing is greyed out, and a tap on it says why. **Download**, for example, doesn't work for a file that's already on your phone.
 
 Hold a button and drag it into a box, from one box to another, or back to **Not shown**. Or tap it and pick **Put by the title**, **Put under the controls** or **Remove**. TalkBack has the same moves. A place that's full says **Full** and won't take another button.
 
