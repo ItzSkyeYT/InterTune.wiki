@@ -146,7 +146,7 @@ For songs you've already downloaded, use **Export to folder** in their menu.
 
 ### Q: What is InterTune Recap, and when does it come out?
 
-It's your year in music, worked out on your phone without uploading your listening. It opens from 2 December. More on [InterTune Recap](InterTune-Recap).
+It's your year in music, worked out on your phone without uploading your listening. It opens from 2 December. Opening it is counted only if **Count this install** is on. More on [InterTune Recap](InterTune-Recap).
 
 ### Q: Why can't I see the download progress or the sleep timer's countdown?
 

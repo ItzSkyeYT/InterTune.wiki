@@ -44,7 +44,7 @@ At the end, you can write yourself a note of up to 500 characters, one each year
 
 ## What it sends
 
-Your Recap is worked out on your phone without uploading your listening.
+Your Recap is worked out on your phone without uploading your listening. Opening it is counted only if **Count this install** is on, in Settings > Privacy and history. That's off unless you turn it on. With it on, the first time you open each year's Recap, InterTune sends one anonymous message with the Recap's name and year and the app's version. It never says what you listened to, and there's no account or ID in it.
 
 **Also add to YouTube Music** sends the playlist to your account, and only when you tap it.
 
