@@ -66,8 +66,6 @@ The room's sheet shows how far apart your phone and the room are. Three settings
 - **Allowed gap**: how far apart the phones can be before they're nudged back. Lower keeps them tighter, higher corrects less often.
 - **Catch-up speed**: how much a phone speeds up or slows down to catch up. Higher is quicker, but easier to hear.
 
-If your connection is too slow to keep up, your phone jumps to where the room is, or the room tells you it can't keep up and you hear it a bit behind.
-
 ## Casting in a room
 
 A guest who [casts](Casting-and-AirPlay) to a TV or speaker leaves the room's music while the cast lasts, and is back with the room when it ends.
