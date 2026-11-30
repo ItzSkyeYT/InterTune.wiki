@@ -73,10 +73,6 @@ While [Battery use](Battery-use) is on **Saver**, downloads wait for Wi-Fi even 
 
 **Tap to calculate download size** shows how much space your folder and your extra import folders take. It can take a moment on a large library.
 
-## Extra copies in your folder
-
-A bug in older versions could leave more than one copy of a song in the download folder. If that happened to you, a card at the top of Downloaded songs says how many copies there are and how much space they take. **Remove** takes them away and keeps one file of each song. **Not now** asks again a week later. Nothing is deleted until you tap **Remove**.
-
 ## Extra import folders
 
 These are folders InterTune only reads songs from. Set them under Settings > Storage and downloads > Advanced > **Configure extra import locations…**. InterTune never adds, changes or deletes files there. If you tap **Remove download** on a song in one of them, it says "This file is in an extra import folder, only read: delete it there."
