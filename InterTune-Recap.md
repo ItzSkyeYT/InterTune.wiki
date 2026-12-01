@@ -10,7 +10,8 @@ From 2 December, the Recap opens by itself the first time you open InterTune. Yo
 To open it again, tap **Your InterTune Recap**:
 
 - at the top of Home, until you've watched as far as the card that sums up your year, and until 31 January at the latest
-- at the top of Settings or of the Stats page, until the next Recap is out
+- at the top of Settings, until two days after you first tap **Open Recap**, or until the end of February if you never do
+- at the top of the Stats page, until the end of February
 
 It's worked out again each time you open it, so what you listen to until 31 December goes in too.
 
@@ -40,7 +41,7 @@ Its songs are replaced each time you open the Recap, so changes you make to the 
 
 ## A note to next year's you
 
-At the end, you can write yourself a note of up to 500 characters, one each year. Tap **Seal it**, and it stays sealed on your phone and in your backups until next year's Recap opens it. **Your notes**, on the Recap's first page and on the Stats page, has the ones that are open and says how many are sealed.
+At the end, you can write yourself a note of up to 500 characters, one each year. Tap **Seal it**, and it stays sealed on your phone and in your backups until next year's Recap opens it. **Your notes**, on the Recap's first page and on the Stats page until the end of February, has the ones that are open and says how many are sealed.
 
 ## What it sends
 
