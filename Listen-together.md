@@ -72,7 +72,7 @@ A guest who [casts](Casting-and-AirPlay) to a TV or speaker leaves the room's mu
 
 ## Who can hear what's in a room
 
-Rooms talk through public relays, servers that pass messages along. Every message is encrypted with the room code, so only people who have the code can read it. Share it only with people you want in the room, because anyone with the code can join. The host sees who joins and can remove them.
+Rooms talk through public relays, servers that pass messages along. Like any server you connect to, a relay can see your IP address, but nothing in the room passes it on to the others. Every message is encrypted with the room code, so only people who have the code can read it. Share it only with people you want in the room, because anyone with the code can join. The host sees who joins and can remove them.
 
 In the link, the code comes after a `#`. That keeps it out of intertune.app's logs and out of chat apps' link previews.
 
